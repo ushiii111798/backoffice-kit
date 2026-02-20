@@ -1,0 +1,1298 @@
+{
+  "account": {
+    "description": "Manage your account and security settings",
+    "phone": {
+      "add": "Add Phone Number",
+      "addAnother": "Add Another Number",
+      "confirmRemove": "Are you sure you want to remove your phone number?",
+      "current": "Current Phone Number",
+      "description": "Manage your phone number for notifications and two-factor authentication",
+      "enterOtp": "Enter Verification Code",
+      "errorInvalidFormat": "Please enter a valid phone number",
+      "errorInvalidOtp": "Please enter a valid 6-digit verification code",
+      "errorRemove": "Failed to remove phone number",
+      "errorSendOtp": "Failed to send verification code",
+      "errorUpdate": "Failed to update phone number",
+      "errorVerify": "Failed to verify phone number",
+      "format": "Enter phone number with country code (e.g., +1234567890)",
+      "otpSent": "Verification code sent to your phone",
+      "otpSentTo": "Code sent to {phone}",
+      "remove": "Remove",
+      "removeSuccess": "Phone number removed successfully",
+      "sendVerification": "Send Verification Code",
+      "title": "Phone Number",
+      "unverified": "Unverified",
+      "update": "Update Phone Number",
+      "verificationComplete": "Phone number verified successfully!",
+      "verificationSuccess": "Phone number verified successfully",
+      "verified": "Verified",
+      "verify": "Verify"
+    },
+    "profile": {
+      "description": "Your account details",
+      "email": "Email",
+      "name": "Name",
+      "phone": "Phone Number",
+      "role": "Role",
+      "tenant": "Tenant",
+      "timezone": "Timezone",
+      "title": "Profile Information"
+    },
+    "tabs": {
+      "profile": "Profile",
+      "security": "Security",
+      "sessions": "Sessions"
+    },
+    "title": "Account Settings"
+  },
+  "admin": {
+    "acrossAllTenants": "Across all tenants",
+    "active": "Active",
+    "activeOrganizations": "Active organizations",
+    "activity": {
+      "buttons": {
+        "hideStats": "Hide Statistics",
+        "refresh": "Refresh",
+        "showStats": "Show Statistics"
+      },
+      "description": "View system activity and audit events",
+      "details": {
+        "action": "Action",
+        "description": "Detailed information about this activity log entry",
+        "errorMessage": "Error Message",
+        "ipAddress": "IP Address",
+        "metadata": "Metadata",
+        "noDescription": "No description",
+        "resource": "Resource",
+        "resourceId": "Resource ID",
+        "status": "Status",
+        "system": "System",
+        "time": "Time",
+        "title": "Activity Details",
+        "user": "User",
+        "userAgent": "User Agent"
+      },
+      "filters": {
+        "action": "Action",
+        "actions": {
+          "create": "Create",
+          "delete": "Delete",
+          "execute": "Execute",
+          "login": "Login",
+          "logout": "Logout",
+          "test": "Test",
+          "update": "Update",
+          "view": "View"
+        },
+        "allActions": "All actions",
+        "allResources": "All resources",
+        "allStatuses": "All statuses",
+        "clearFilters": "Clear Filters",
+        "resource": "Resource",
+        "resources": {
+          "auth": "Authentication",
+          "emailSettings": "Email Settings",
+          "report": "Report",
+          "samlConfig": "SAML Config",
+          "tenant": "Tenant",
+          "user": "User"
+        },
+        "search": "Search",
+        "searchPlaceholder": "Search descriptions...",
+        "status": "Status",
+        "title": "Filters"
+      },
+      "loading": "Loading activity logs...",
+      "stats": {
+        "lastFailures": "Last 10 failures",
+        "mostActiveUser": "Most Active User",
+        "recentFailures": "Recent Failures",
+        "successRate": "Success Rate",
+        "times": "{count} times",
+        "totalActivities": "{count} total activities",
+        "totalActivity": "Total Activity",
+        "uniqueUsers": "Unique users: {count}"
+      },
+      "status": {
+        "failed": "Failed",
+        "success": "Success"
+      },
+      "table": {
+        "action": "Action",
+        "actions": "Actions",
+        "description": "Description",
+        "ipAddress": "IP Address",
+        "next": "Next",
+        "noDescription": "No description",
+        "pageOf": "Page {current} of {total}",
+        "previous": "Previous",
+        "resource": "Resource",
+        "showingEntries": "Showing {start} to {end} of {total} entries",
+        "status": "Status",
+        "system": "System",
+        "time": "Time",
+        "title": "Activity Log",
+        "user": "User"
+      },
+      "title": "Activity Log"
+    },
+    "commonTasks": "Common administrative tasks",
+    "console": "Admin Console",
+    "currentTenant": "Current Tenant",
+    "currentlyLoggedIn": "Currently logged in",
+    "error": "Error",
+    "inYourTenant": "In your tenant",
+    "inactive": "Inactive",
+    "info": "Information",
+    "latestSystemEvents": "Latest system events",
+    "manageAllUsers": "Manage all users",
+    "manageTenantUsers": "Manage tenant users",
+    "manageTenants": "Manage Tenants",
+    "manageTenantsDescription": "Add, edit, or remove organizations",
+    "manageUsers": "Manage Users",
+    "metrics": {
+      "activeSessions": "Active Sessions",
+      "reports": "Reports",
+      "totalTenants": "Total Tenants",
+      "totalUsers": "Total Users"
+    },
+    "navigation": {
+      "activityLog": "Activity Log",
+      "dashboard": "Dashboard",
+      "groups": {
+        "configuration": "Configuration",
+        "organization": "Organization",
+        "overview": "Overview",
+        "reports": "Reports & Logs",
+        "security": "Security"
+      },
+      "permissions": "Permissions",
+      "scheduledReports": "Scheduled Reports",
+      "sessions": "Sessions",
+      "settings": "Settings",
+      "system": {
+        "debug": "System Debug",
+        "email": "System Email",
+        "notifications": "System Notifications",
+        "security": "System Security",
+        "title": "System Settings"
+      },
+      "tenants": "Tenants",
+      "users": "Users"
+    },
+    "noDescription": "No description",
+    "noRecentActivity": "No recent activity",
+    "permissions": {
+      "actions": "Actions",
+      "add": "Add",
+      "addPermission": "Add Permission",
+      "adminOnly": "Admin only",
+      "allPermissions": "All Permissions",
+      "alreadyGranted": "Already granted",
+      "availablePermissions": "Available Permissions",
+      "availablePermissionsDescription": "These are the permissions that can be granted to users",
+      "description": "Manage additional permissions for users in your tenant",
+      "failedToAddPermission": "Failed to add permission",
+      "failedToRemovePermission": "Failed to remove permission",
+      "grantPermission": "Grant Permission",
+      "grantPermissionsTo": "Grant additional permissions to {email}",
+      "granting": "Granting...",
+      "noPermissions": "No permissions",
+      "noUsersFound": "No users found",
+      "permissionAddedSuccess": "Permission added successfully",
+      "permissionRemovedSuccess": "Permission removed successfully",
+      "permissions": "Permissions",
+      "role": "Role",
+      "searchUsersPlaceholder": "Search users...",
+      "selectPermission": "Select a permission",
+      "title": "User Permissions",
+      "user": "User",
+      "users": "Users",
+      "usersDescription": "Grant or revoke permissions for users. System admins have all permissions by default."
+    },
+    "quickActions": "Quick Actions",
+    "recentActivity": "Recent Activity",
+    "reports": {
+      "createReport": "Create Report",
+      "createScheduledReport": "Create Scheduled Report",
+      "deleteConfirm": {
+        "message": "Are you sure you want to delete this report? This action cannot be undone.",
+        "title": "Delete Report"
+      },
+      "description": "Create and manage automated reports",
+      "editReport": "Edit Report",
+      "error": {
+        "emailSettingsWarning": "Email Settings Warning",
+        "emailSettingsWarningMessage": "Could not verify email settings. The report will be created but email notifications may not work if SMTP is not properly configured.",
+        "endDateAfterStart": "End date must be after start date",
+        "enterCronExpression": "Please enter a valid cron expression for custom frequency",
+        "executionFailed": "Execution Failed",
+        "failedToDeleteReport": "Failed to delete report",
+        "failedToExecuteReport": "Failed to execute report",
+        "failedToSaveReport": "Failed to save report",
+        "failedToUpdateReport": "Failed to update report",
+        "invalidDateRange": "Invalid Date Range",
+        "missingCronExpression": "Missing Cron Expression",
+        "selectBothDates": "Please select both start and end dates for custom range",
+        "smtpNotConfigured": "SMTP Not Configured",
+        "smtpNotConfiguredMessage": "Email notifications are configured but SMTP settings are not available. The report will be created but email notifications may not work. Configure SMTP settings in System Email Settings."
+      },
+      "form": {
+        "cancel": "Cancel",
+        "createReport": "Create Report",
+        "customFrequency": "Custom Frequency (Cron Expression)",
+        "dayOfMonth": "Day of Month",
+        "dayOfWeek": "Day of Week",
+        "days": {
+          "friday": "Friday",
+          "monday": "Monday",
+          "saturday": "Saturday",
+          "sunday": "Sunday",
+          "thursday": "Thursday",
+          "tuesday": "Tuesday",
+          "wednesday": "Wednesday"
+        },
+        "description": "Description",
+        "endDate": "End Date",
+        "frequency": {
+          "custom": "Custom",
+          "daily": "Daily",
+          "monthly": "Monthly",
+          "weekly": "Weekly"
+        },
+        "frequencyLabel": "Frequency",
+        "notifications": {
+          "addEmail": "Add Email",
+          "addSlack": "Add Slack",
+          "addTelegram": "Add Telegram",
+          "emailAddress": "Email address",
+          "slackWebhookHelp": "Get your webhook URL from Slack's incoming webhooks app",
+          "slackWebhookUrl": "Slack webhook URL",
+          "telegramBotToken": "Telegram bot token",
+          "telegramBotTokenHelp": "Create a bot with @BotFather and get the token",
+          "telegramChatId": "Telegram chat ID",
+          "telegramChatIdHelp": "Use @RawDataBot to get your chat ID"
+        },
+        "notificationsLabel": "Notifications",
+        "ordinals": {
+          "first": "1st",
+          "nth": "{day}th",
+          "second": "2nd",
+          "third": "3rd"
+        },
+        "reportName": "Report Name",
+        "reportType": {
+          "costForecast": "Cost Forecast",
+          "costSummary": "Cost Summary",
+          "serviceBreakdown": "Service Breakdown"
+        },
+        "reportTypeLabel": "Report Type",
+        "startDate": "Start Date",
+        "time": "Time",
+        "timeRange": {
+          "customRange": "Custom Range",
+          "last12Months": "Last 12 Months",
+          "last14Days": "Last 14 Days",
+          "last30Days": "Last 30 Days",
+          "last60Days": "Last 60 Days",
+          "last6Months": "Last 6 Months",
+          "last7Days": "Last 7 Days",
+          "last90Days": "Last 90 Days",
+          "lastMonth": "Last Month",
+          "lastQuarter": "Last Quarter",
+          "lastWeek": "Last Week",
+          "lastYear": "Last Year",
+          "thisMonth": "This Month",
+          "thisQuarter": "This Quarter",
+          "thisWeek": "This Week",
+          "thisYear": "This Year",
+          "today": "Today",
+          "yesterday": "Yesterday"
+        },
+        "timeRangeLabel": "Time Range",
+        "updateReport": "Update Report",
+        "waiting": "Waiting..."
+      },
+      "loading": "Loading scheduled reports...",
+      "success": {
+        "reportCreated": "Report created successfully",
+        "reportDeleted": "Report deleted successfully",
+        "reportExecutionStarted": "Report execution started. You will receive a notification when it completes.",
+        "reportStatusUpdated": "Report status updated successfully",
+        "reportUpdated": "Report updated successfully",
+        "title": "Success"
+      },
+      "table": {
+        "actions": "Actions",
+        "active": "Active",
+        "frequency": "Frequency",
+        "inactive": "Inactive",
+        "lastRun": "Last Run",
+        "name": "Name",
+        "never": "Never",
+        "nextRun": "Next Run",
+        "none": "None",
+        "notifications": "Notifications",
+        "status": "Status",
+        "type": "Type"
+      },
+      "title": "Scheduled Reports"
+    },
+    "save": "Save Settings",
+    "sessions": {
+      "accessDenied": "Access Denied",
+      "accessDeniedDescription": "Only administrators can manage sessions.",
+      "actions": "Actions",
+      "active": "Active",
+      "activeOnly": "Active Only",
+      "allSessions": "All Sessions",
+      "allUsers": "All Users",
+      "cardDescription": "View and manage user sessions",
+      "cardTitle": "Active Sessions",
+      "chromeBrowser": "Chrome Browser",
+      "descriptionAdmin": "Manage active sessions within your organization",
+      "descriptionSystemAdmin": "Manage active sessions across all tenants",
+      "device": "Device",
+      "expires": "Expires",
+      "filterByStatus": "Filter by status",
+      "filterByUser": "Filter by user",
+      "firefoxBrowser": "Firefox Browser",
+      "iPad": "iPad",
+      "iPhone": "iPhone",
+      "inactiveOnly": "Inactive Only",
+      "ipAddress": "IP Address",
+      "lastActive": "Last Active",
+      "loading": "Loading sessions...",
+      "mobileDevice": "Mobile Device",
+      "noName": "No name",
+      "noSessions": "No sessions found",
+      "revokeAll": "Revoke All",
+      "revokeAllSessions": "Revoke All Sessions",
+      "revokeAllSessionsDescription": "Are you sure you want to revoke all sessions for {email}? The user will need to log in again on all devices.",
+      "revokeAllSessionsTitle": "Revoke All Sessions",
+      "revokeSession": "Revoke Session",
+      "revokeSessionDescription": "Are you sure you want to revoke this session? The user will need to log in again.",
+      "revokeSessionTitle": "Revoke Session",
+      "revoked": "Revoked",
+      "safariBrowser": "Safari Browser",
+      "searchPlaceholder": "Search by email...",
+      "status": "Status",
+      "title": "Session Management",
+      "unknown": "Unknown",
+      "unknownDevice": "Unknown Device",
+      "webBrowser": "Web Browser"
+    },
+    "settings": {
+      "description": "Manage your {scope} settings and preferences",
+      "sections": {
+        "authSecurity": {
+          "description": "Manage authentication methods and security settings",
+          "items": {
+            "passwordPolicy": {
+              "description": "Set password requirements and expiration rules",
+              "name": "Password Policy"
+            },
+            "samlSSO": {
+              "description": "Configure single sign-on with your identity provider",
+              "name": "SAML SSO Configuration"
+            }
+          },
+          "title": "Authentication & Security"
+        },
+        "integrations": {
+          "description": "Configure external service integrations",
+          "items": {
+            "emailConfig": {
+              "description": "Configure SMTP settings for email notifications",
+              "name": "Email Configuration"
+            },
+            "webhookNotifications": {
+              "description": "Set up webhook endpoints for cost alerts",
+              "name": "Webhook Notifications"
+            }
+          },
+          "title": "Integrations"
+        },
+        "organization": {
+          "description": "Manage your organization settings",
+          "items": {
+            "tenantInfo": {
+              "description": "Update organization name, domain, and contact details",
+              "name": "Tenant Information"
+            },
+            "userManagement": {
+              "description": "Manage users, roles, and permissions",
+              "name": "User Management"
+            }
+          },
+          "title": "Organization"
+        }
+      },
+      "system": "system",
+      "tenant": "tenant",
+      "title": "Settings"
+    },
+    "success": "Success",
+    "switchTenant": "Switch Tenant",
+    "system": {
+      "debug": {
+        "accessDenied": {
+          "description": "Only system administrators can access this page.",
+          "title": "Access Denied"
+        },
+        "config": {
+          "description": "All environment variables ({total} total, {shown} shown)",
+          "errors": {
+            "adjustFilters": "Try adjusting your filters or refresh the data.",
+            "noConfigurations": "No configurations found"
+          },
+          "filters": {
+            "allCategories": "All categories",
+            "category": "Category",
+            "clearFilters": "Clear Filters",
+            "search": "Search",
+            "searchPlaceholder": "Search keys or descriptions...",
+            "showSensitive": "Show sensitive variables"
+          },
+          "table": {
+            "configurationKey": "Configuration Key",
+            "description": "Description",
+            "sensitive": "Sensitive",
+            "value": "Value"
+          },
+          "title": "System Configurations",
+          "variableCount": "({count} variables)"
+        },
+        "database": {
+          "cards": {
+            "activeConnections": "Active Connections",
+            "connectionStatus": "Connection Status",
+            "databaseSize": "Database Size",
+            "utilization": "% utilization"
+          },
+          "description": "Monitor database health and performance",
+          "errors": {
+            "noStatus": "No Database Status Available",
+            "retrieveFailed": "Failed to retrieve database information."
+          },
+          "tables": {
+            "rowCount": "Row Count",
+            "size": "Size",
+            "tableName": "Table Name",
+            "title": "Database Tables"
+          },
+          "title": "Database Status"
+        },
+        "description": "Debug and monitor system components",
+        "jobLogs": {
+          "description": "Detailed execution history and logs for job {jobId}",
+          "errors": {
+            "noLogs": "No logs available"
+          },
+          "executionHistory": {
+            "table": {
+              "completed": "Completed",
+              "duration": "Duration",
+              "instance": "Instance",
+              "started": "Started",
+              "status": "Status"
+            },
+            "title": "Execution History"
+          },
+          "jobDetails": {
+            "created": "Created",
+            "error": "Error",
+            "payload": "Payload",
+            "priority": "Priority",
+            "scheduledFor": "Scheduled For",
+            "status": "Status",
+            "tenant": "Tenant",
+            "title": "Job Details",
+            "type": "Type"
+          },
+          "title": "Job Execution Logs"
+        },
+        "messages": {
+          "jobCancelFailed": "Failed to cancel job",
+          "jobCancelledSuccess": "Job cancelled successfully",
+          "jobPauseFailed": "Failed to pause job",
+          "jobPausedSuccess": "Job paused successfully",
+          "jobResumeFailed": "Failed to resume job",
+          "jobResumedSuccess": "Job resumed successfully",
+          "jobTriggerFailed": "Failed to trigger job",
+          "jobTriggeredSuccess": "Job triggered successfully",
+          "schedulerStartFailed": "Failed to start scheduler",
+          "schedulerStartedSuccess": "Scheduler started successfully",
+          "schedulerStopFailed": "Failed to stop scheduler",
+          "schedulerStoppedSuccess": "Scheduler stopped successfully"
+        },
+        "scheduler": {
+          "actions": {
+            "start": "Start Scheduler",
+            "stop": "Stop Scheduler"
+          },
+          "autoRefresh": "Auto-refresh",
+          "cards": {
+            "activeTasks": "Active Tasks",
+            "jobQueue": "Job Queue",
+            "jobStats": {
+              "failed": "{count} failed",
+              "pending": "{count} pending",
+              "running": "{count} running"
+            },
+            "schedulerStatus": "Scheduler Status",
+            "successRate": "Success Rate",
+            "tasksSummary": "{active} active, {paused} paused"
+          },
+          "errors": {
+            "loadFailed": "Failed to load scheduler data",
+            "tryAgain": "Please try again later"
+          },
+          "jobTypeDistribution": {
+            "title": "Job Type Distribution"
+          },
+          "recentJobs": {
+            "description": "Jobs in the queue and recently executed",
+            "table": {
+              "actions": "Actions",
+              "created": "Created",
+              "priority": "Priority",
+              "scheduledFor": "Scheduled For",
+              "status": "Status",
+              "tenant": "Tenant",
+              "type": "Type"
+            },
+            "title": "Recent Jobs"
+          },
+          "scheduledTasks": {
+            "description": "Cron jobs and scheduled reports",
+            "table": {
+              "actions": "Actions",
+              "lastRun": "Last Run",
+              "never": "Never",
+              "nextRun": "Next Run",
+              "schedule": "Schedule",
+              "status": "Status",
+              "taskName": "Task Name",
+              "type": "Type"
+            },
+            "title": "Scheduled Tasks"
+          },
+          "status": {
+            "description": "Real-time scheduler status",
+            "notInitialized": "Scheduler not initialized",
+            "running": "Running",
+            "stopped": "Stopped",
+            "title": "Scheduler Status",
+            "uptime": "Uptime:"
+          }
+        },
+        "system": {
+          "cards": {
+            "connectionStatus": "Connection status",
+            "cpuUsage": "CPU Usage",
+            "currentLoad": "Current load",
+            "diskUsage": "Disk Usage",
+            "memoryUsage": "Memory Usage",
+            "networkStatus": "Network Status",
+            "uptime": "Uptime"
+          },
+          "description": "Monitor system health and performance",
+          "errors": {
+            "noStatus": "No System Status Available",
+            "retrieveFailed": "Failed to retrieve system information."
+          },
+          "title": "System Status"
+        },
+        "tabs": {
+          "config": "Configurations",
+          "database": "DB Status",
+          "scheduler": "Debug Scheduler",
+          "system": "System Status"
+        },
+        "title": "System Debug"
+      },
+      "email": {
+        "buttons": {
+          "saveSettings": "Save Settings",
+          "saving": "Saving...",
+          "sendTestEmail": "Send Test Email",
+          "sending": "Sending..."
+        },
+        "description": "Configure email settings for the entire system",
+        "form": {
+          "enterPassword": "Enter password",
+          "fromEmail": "From Email",
+          "fromEmailPlaceholder": "noreply@example.com",
+          "fromName": "From Name",
+          "fromNamePlaceholder": "OpsNow Platform",
+          "hide": "Hide",
+          "leaveBlankToKeepCurrent": "leave blank to keep current",
+          "show": "Show",
+          "smtpHost": "SMTP Host",
+          "smtpHostPlaceholder": "smtp.example.com",
+          "smtpPassword": "SMTP Password",
+          "smtpPort": "SMTP Port",
+          "smtpUsername": "SMTP Username",
+          "smtpUsernamePlaceholder": "username@example.com",
+          "useSslTls": "Use SSL/TLS (typically for port 465)"
+        },
+        "loading": "Loading email settings...",
+        "security": {
+          "notes": {
+            "appSpecificPasswords": "Use app-specific passwords for Gmail or other providers with 2FA",
+            "encrypted": "SMTP credentials are encrypted and stored securely in the database",
+            "productionService": "For production use, consider using a dedicated email service like SendGrid or Amazon SES",
+            "testConfiguration": "Test your configuration before enabling email notifications"
+          },
+          "title": "Email Security Notes"
+        },
+        "settings": {
+          "description": "Configure SMTP settings for sending system emails and notifications",
+          "enableEmail": "Enable Email Functionality",
+          "title": "Email Settings"
+        },
+        "status": {
+          "disabled": "Disabled",
+          "enabled": "Enabled"
+        },
+        "testEmail": {
+          "placeholder": "test@example.com",
+          "title": "Test Email Configuration"
+        },
+        "title": "System Email Configuration",
+        "toast": {
+          "testEmailError": "Failed to send test email",
+          "testEmailSuccess": "Test email sent successfully",
+          "updateError": "Failed to update email settings",
+          "updateSuccess": "Email settings updated successfully"
+        },
+        "validation": {
+          "requiredFields": "Please fill in all required fields",
+          "testEmailRequired": "Please enter a test email address"
+        }
+      },
+      "notifications": {
+        "buttons": {
+          "saveSettings": "Save Settings",
+          "saving": "Saving..."
+        },
+        "common": {
+          "hide": "Hide",
+          "show": "Show"
+        },
+        "description": "Configure notification channels for the entire system",
+        "email": {
+          "enable": "Enable email notifications",
+          "requiresConfiguration": "Requires email configuration to be set up first",
+          "title": "Email Notifications"
+        },
+        "guide": {
+          "slack": {
+            "step1": "Create a Slack app at api.slack.com",
+            "step2": "Enable Incoming Webhooks",
+            "step3": "Add webhook to your workspace",
+            "step4": "Copy the webhook URL and paste it here",
+            "title": "Slack Webhook"
+          },
+          "telegram": {
+            "step1": "Message @BotFather on Telegram",
+            "step2": "Create a new bot with /newbot",
+            "step3": "Copy the bot token and paste it here",
+            "step4": "Users must start a chat with your bot to receive notifications",
+            "title": "Telegram Bot"
+          },
+          "title": "Integration Setup Guide"
+        },
+        "loading": "Loading notification settings...",
+        "messages": {
+          "updateError": "Failed to update notification settings",
+          "updateSuccess": "Notification settings updated successfully"
+        },
+        "settings": {
+          "description": "Configure how the system sends notifications for reports and alerts",
+          "enableSystemNotifications": "Enable System Notifications",
+          "title": "Notification Settings"
+        },
+        "slack": {
+          "configuredPlaceholder": "***CONFIGURED*** (enter new URL to update)",
+          "enable": "Enable Slack notifications",
+          "title": "Slack Integration",
+          "webhookPlaceholder": "https://hooks.slack.com/services/...",
+          "webhookUrl": "Slack Webhook URL"
+        },
+        "status": {
+          "disabled": "Disabled",
+          "enabled": "Enabled"
+        },
+        "telegram": {
+          "botToken": "Telegram Bot Token",
+          "configuredPlaceholder": "***CONFIGURED*** (enter new token to update)",
+          "enable": "Enable Telegram notifications",
+          "title": "Telegram Integration",
+          "tokenPlaceholder": "123456789:ABCdefGHIjklMNOpqrsTUVwxyz..."
+        },
+        "title": "System Notification Configuration",
+        "validation": {
+          "slackWebhookRequired": "Slack webhook URL is required when Slack is enabled",
+          "telegramTokenRequired": "Telegram bot token is required when Telegram is enabled"
+        }
+      },
+      "security": {
+        "buttons": {
+          "save": "Save Security Settings",
+          "saving": "Saving..."
+        },
+        "description": "Configure security policies and defaults for the system",
+        "generalSettings": {
+          "defaultTimezone": {
+            "description": "Default timezone for new users and system processes",
+            "label": "Default Timezone"
+          },
+          "description": "System-wide defaults and regional settings",
+          "title": "General Settings"
+        },
+        "loading": "Loading security settings...",
+        "passwordPolicy": {
+          "description": "Configure password requirements for all users",
+          "minLength": {
+            "label": "Minimum Password Length"
+          },
+          "requirements": {
+            "label": "Password Requirements",
+            "lowercase": "Require lowercase letters (a-z)",
+            "numbers": "Require numbers (0-9)",
+            "symbols": "Require special characters (!@#$%^&*)",
+            "uppercase": "Require uppercase letters (A-Z)"
+          },
+          "title": "Password Policy"
+        },
+        "sessionManagement": {
+          "description": "Configure user session policies",
+          "maxLoginAttempts": {
+            "description": "Number of failed login attempts before account lockout",
+            "label": "Max Login Attempts"
+          },
+          "sessionTimeout": {
+            "description": "How long a user session remains valid (minimum 5 minutes)",
+            "label": "Session Timeout (seconds)"
+          },
+          "title": "Session Management"
+        },
+        "sessionTimeout": {
+          "hoursMinutes": "{hours, plural, =1 {# hour} other {# hours}}{minutes, plural, =0 {} other { # min}}",
+          "minutes": "{minutes, plural, =1 {# minute} other {# minutes}}"
+        },
+        "title": "System Security Settings",
+        "toast": {
+          "updateError": "Failed to update security settings",
+          "updateSuccess": "Security settings updated successfully"
+        },
+        "totp": {
+          "accessDenied": "Only administrators can manage two-factor authentication here.",
+          "apiError": {
+            "codeLabel": "Error code:",
+            "messageLabel": "Error message:",
+            "unknownCode": "UNKNOWN_ERROR",
+            "validationCode": "VALIDATION_ERROR"
+          },
+          "buttons": {
+            "confirm": "Confirm and Enable",
+            "disable": "Disable Two-Factor Authentication",
+            "regenerateRecoveryCodes": "Regenerate Recovery Codes",
+            "startEnrollment": "Start Enrollment"
+          },
+          "confirm": {
+            "label": "Authenticator Code",
+            "placeholder": "Enter 6-digit code"
+          },
+          "description": "Enroll and manage TOTP-based two-factor authentication for privileged access.",
+          "disable": {
+            "codeLabel": "TOTP Code",
+            "codePlaceholder": "Enter TOTP code",
+            "description": "Disable TOTP using either a current authenticator code or a recovery code.",
+            "recoveryCodeLabel": "Recovery Code",
+            "recoveryCodePlaceholder": "Enter recovery code",
+            "title": "Disable"
+          },
+          "enroll": {
+            "description": "Generate a secret, add it to your authenticator app, then confirm with the first code.",
+            "otpauthUri": "OTPAuth URI",
+            "secret": "Shared Secret",
+            "title": "Enroll"
+          },
+          "loading": "Loading security settings...",
+          "messages": {
+            "errorTitle": "Request failed",
+            "successTitle": "Request completed"
+          },
+          "recoveryCodes": {
+            "description": "Store these recovery codes securely. Each code can be used to recover access once.",
+            "shownOnceWarning": "Recovery codes are shown once. Save them now in a secure location.",
+            "title": "Recovery Codes"
+          },
+          "status": {
+            "disabled": "Two-factor authentication is disabled",
+            "disabledDescription": "You must enroll before accessing privileged API operations.",
+            "enabled": "Two-factor authentication is enabled",
+            "enabledDescription": "Your privileged API access is protected by TOTP.",
+            "title": "Status"
+          },
+          "title": "Two-Factor Authentication (TOTP)",
+          "toast": {
+            "confirmed": "Two-factor authentication has been enabled",
+            "disabled": "Two-factor authentication has been disabled",
+            "enrollStarted": "TOTP enrollment has started",
+            "recoveryCodesRegenerated": "Recovery codes regenerated"
+          },
+          "validation": {
+            "confirmCodeRequired": "Enter an authenticator code first",
+            "disableCredentialRequired": "Provide either a TOTP code or a recovery code"
+          }
+        }
+      }
+    },
+    "systemAdmin": "System Admin",
+    "tenantAdmin": "Tenant Admin",
+    "tenants": {
+      "accessDenied": "Access Denied",
+      "accessDeniedMessage": "Only system administrators can manage tenants.",
+      "addTenant": "Add Tenant",
+      "addTenantDescription": "Add a new tenant organization with access.",
+      "createNewTenant": "Create New Tenant",
+      "deleteConfirmation": "Are you sure you want to delete this tenant? This action cannot be undone.",
+      "deleteTenant": "Delete Tenant",
+      "description": "Manage organizations and their configurations",
+      "editTenant": "Edit Tenant",
+      "failedToDeleteTenant": "Failed to delete tenant",
+      "fields": {
+        "domain": "Domain",
+        "name": "Name"
+      },
+      "loadingTenants": "Loading tenants...",
+      "tenantCreatedSuccess": "Tenant created successfully",
+      "tenantDeletedSuccess": "Tenant deleted successfully",
+      "tenantUpdatedSuccess": "Tenant updated successfully",
+      "title": "Tenant Management",
+      "updateTenantDescription": "Update tenant information and configuration."
+    },
+    "title": "Admin Dashboard",
+    "validation": {
+      "error": "Validation Error"
+    },
+    "viewAllActivity": "View all activity",
+    "welcome": "Welcome to the admin console"
+  },
+  "auth": {
+    "accountLocked": "Account has been locked due to multiple failed attempts",
+    "authenticationFailed": "Authentication failed. Please check your credentials.",
+    "email": "Email",
+    "invalidCredentials": "Invalid email or password",
+    "loggingOut": "Logging out...",
+    "loginWithSSO": "Login with SSO",
+    "logout": "Logout",
+    "organizationDomain": "Organization Domain",
+    "password": "Password",
+    "sessionExpired": "Your session has expired. Please sign in again.",
+    "signIn": "Sign In to OpsNow Platform",
+    "signInButton": "Sign In",
+    "signInDescription": "Enter your credentials to access your account",
+    "signInWithSSO": "Sign In with SSO",
+    "ssoDescription": "Enter your organization's domain to continue with SSO",
+    "ssoNotConfigured": "SSO is not configured for this domain"
+  },
+  "common": {
+    "actions": "Actions",
+    "active": "Active",
+    "all": "All",
+    "back": "Back",
+    "cancel": "Cancel",
+    "close": "Close",
+    "comingSoon": "Coming Soon",
+    "configure": "Configure",
+    "confirmPassword": "Confirm Password",
+    "copy": "Copy",
+    "created": "Created",
+    "delete": "Delete",
+    "description": "Description",
+    "disabled": "Disabled",
+    "edit": "Edit",
+    "email": "Email",
+    "enabled": "Enabled",
+    "error": "Error",
+    "export": "Export",
+    "filter": "Filter",
+    "inactive": "Inactive",
+    "loading": "Loading...",
+    "name": "Name",
+    "next": "Next",
+    "no": "No",
+    "notAvailable": "N/A",
+    "notSet": "Not set",
+    "ok": "OK",
+    "optional": "Optional",
+    "password": "Password",
+    "previous": "Previous",
+    "refresh": "Refresh",
+    "required": "Required",
+    "save": "Save",
+    "search": "Search",
+    "status": "Status",
+    "tenantDefault": "Tenant Default",
+    "timeRange": {
+      "12h": "Last 12 hours",
+      "1h": "Last 1 hour",
+      "24h": "Last 24 hours",
+      "3d": "Last 3 days",
+      "3h": "Last 3 hours",
+      "6h": "Last 6 hours",
+      "7d": "Last 7 days"
+    },
+    "updated": "Updated",
+    "yes": "Yes"
+  },
+  "costTable": {
+    "cost": "Cost",
+    "percentage": "Percentage",
+    "service": "Service",
+    "total": "Total"
+  },
+  "credentials": {
+    "adminCanConfigure": " As an administrator, you can configure these settings.",
+    "askAdministrator": "Please ask your administrator to configure {service} settings.",
+    "configurationMissing": "Configuration Missing",
+    "configurationRequired": "Configuration Required",
+    "configure": "Configure",
+    "contactAdministrator": " Please contact your administrator to set up the required credentials.",
+    "notConfigured": "credentials have not been configured for your organization.",
+    "whatYouNeed": "What you need:"
+  },
+  "dashboard": {
+    "activeServices": "Active services",
+    "costPerDay": "Cost per day",
+    "costTrend": "Cost Trend",
+    "dailyAverage": "Daily Average",
+    "granularity": "Granularity",
+    "selectPeriod": "Select period",
+    "serviceBreakdown": "Service Breakdown",
+    "servicesUsed": "Services Used",
+    "sidebar": {
+      "loggedInAs": "Logged in as",
+      "permissions": "Permissions",
+      "role": "Role"
+    },
+    "timeRanges": {
+      "currentMonth": "Current month",
+      "daily": "Daily",
+      "last30Days": "Last 30 days",
+      "last7Days": "Last 7 days",
+      "last90Days": "Last 90 days",
+      "monthly": "Monthly"
+    },
+    "title": "Cost Dashboard",
+    "topService": "Top Service",
+    "totalCost": "Total Cost",
+    "welcome": "Welcome back"
+  },
+  "dateTime": {
+    "date": "Date",
+    "dateFormat": "MM/DD/YYYY",
+    "dateTimeFormat": "MM/DD/YYYY hh:mm A",
+    "lastMonth": "Last month",
+    "lastWeek": "Last week",
+    "thisMonth": "This month",
+    "thisWeek": "This week",
+    "timeFormat": "hh:mm A",
+    "today": "Today",
+    "weekdays": {
+      "fri": "Fri",
+      "mon": "Mon",
+      "sat": "Sat",
+      "sun": "Sun",
+      "thu": "Thu",
+      "tue": "Tue",
+      "wed": "Wed"
+    },
+    "yesterday": "Yesterday"
+  },
+  "emailConfig": {
+    "active": "Active",
+    "addEmailConfiguration": "Add Email Configuration",
+    "configDeleteError": "Failed to delete email settings",
+    "configDeletedSuccess": "Email settings deleted successfully",
+    "configSaveError": "Failed to save email settings",
+    "configSavedSuccess": "Email settings saved successfully",
+    "deleteConfiguration": "Delete Configuration",
+    "deleteConfirmation": "Are you sure you want to delete the email configuration? This action cannot be undone and will disable all email notifications for this tenant.",
+    "deleteEmailConfiguration": "Delete Email Configuration",
+    "deleting": "Deleting...",
+    "description": "Configure SMTP settings for sending scheduled report emails for your tenant",
+    "editConfiguration": "Edit Configuration",
+    "enableEmailNotifications": "Enable Email Notifications",
+    "enterEmailPlaceholder": "Enter email address to test",
+    "enterPassword": "Enter password",
+    "enterTestEmailError": "Please enter a test email address",
+    "fromEmail": "From Email",
+    "fromName": "From Name",
+    "hasPassword": "••••••••",
+    "inactive": "Inactive",
+    "lastTested": "Last tested",
+    "leaveBlankToKeepExisting": "Leave blank to keep existing",
+    "loading": "Loading email settings...",
+    "neverTested": "Never tested",
+    "noConfigDescription": "Set up your SMTP server to enable email notifications for scheduled reports.",
+    "noConfigurationFound": "No Email Configuration Found",
+    "notConfigured": "Not configured",
+    "portOptions": {
+      "25": "25 (Standard)",
+      "2525": "2525 (Alternative)",
+      "465": "465 (SSL/TLS)",
+      "587": "587 (STARTTLS)"
+    },
+    "saveConfiguration": "Save Configuration",
+    "saving": "Saving...",
+    "security": "Security",
+    "sendTestEmail": "Send Test Email",
+    "smtpConfigDescription": "Configure your SMTP server settings for sending email notifications",
+    "smtpConfiguration": "SMTP Configuration",
+    "smtpHost": "SMTP Host",
+    "smtpPassword": "SMTP Password",
+    "smtpPort": "SMTP Port",
+    "smtpUser": "SMTP Username",
+    "testEmail": "Test Email",
+    "testEmailAddress": "Test Email Address",
+    "testEmailConfiguration": "Test Email Configuration",
+    "testEmailDescription": "Send a test email to verify your SMTP configuration is working correctly.",
+    "testEmailSentSuccess": "Test email sent successfully!",
+    "testing": "Sending...",
+    "title": "Email Configuration",
+    "useSslTls": "Use SSL/TLS (required for port 465)"
+  },
+  "errors": {
+    "createFailed": "Failed to create the resource",
+    "deleteFailed": "Failed to delete the resource",
+    "duplicateEntry": "This entry already exists",
+    "forbidden": "Access forbidden",
+    "generic": "An error occurred. Please try again.",
+    "genericError": "An error occurred",
+    "invalidInput": "Invalid input provided",
+    "networkError": "Network error. Please check your connection.",
+    "notFound": "Resource not found",
+    "serverError": "Internal server error",
+    "sessionExpired": "Your session has expired. Please sign in again.",
+    "unauthorized": "You are not authorized to perform this action",
+    "updateFailed": "Failed to update the resource",
+    "validation": "Validation error"
+  },
+  "navigation": {
+    "adminConsole": "Admin Console",
+    "appName": "OpsNow Platform",
+    "costs": "Costs",
+    "dashboard": "Dashboard",
+    "logout": "Logout",
+    "myAccount": "My Account",
+    "reports": "Reports",
+    "settings": "Settings",
+    "timezoneSettings": "Timezone Settings"
+  },
+  "saml": {
+    "actions": {
+      "copiedToClipboard": "Copied to clipboard",
+      "saveConfiguration": "Save Configuration",
+      "saving": "Saving...",
+      "testConfiguration": "Test SAML Configuration",
+      "testInstructions": "Testing Instructions",
+      "updateError": "Failed to update SAML configuration",
+      "updateSuccess": "SAML configuration updated successfully"
+    },
+    "advanced": {
+      "attributeMapping": "Attribute Mapping",
+      "clockSkew": "Clock Skew (ms)",
+      "digestAlgorithm": "Digest Algorithm",
+      "digestAlgorithmPlaceholder": "sha256",
+      "emailAttribute": "Email Attribute",
+      "emailAttributePlaceholder": "email",
+      "nameAttribute": "Name Attribute",
+      "nameAttributePlaceholder": "name",
+      "nameIdFormat": "Name ID Format",
+      "nameIdFormatPlaceholder": "urn:oasis:names:tc:SAML:1.1:nameid-format:emailAddress",
+      "signatureAlgorithm": "Signature Algorithm",
+      "signatureAlgorithmPlaceholder": "sha256",
+      "title": "Advanced Settings"
+    },
+    "description": "Configure SAML SSO for this tenant",
+    "disabled": "SAML Disabled",
+    "enabled": "SAML Enabled",
+    "fields": {
+      "callbackUrl": "Callback URL",
+      "certificate": "X.509 Certificate",
+      "certificatePlaceholder": "-----BEGIN CERTIFICATE-----\n...\n-----END CERTIFICATE-----",
+      "entryPoint": "IdP Entry Point",
+      "entryPointPlaceholder": "https://your-idp.com/saml/sso",
+      "issuer": "Issuer (Entity ID)",
+      "issuerDescription": "Unique identifier for your application",
+      "issuerPlaceholder": "https://your-app.com/saml/metadata",
+      "metadataUrl": "Metadata URL",
+      "serviceProviderMetadata": "Service Provider Metadata"
+    },
+    "importMetadata": {
+      "enterUrl": "Please enter a metadata URL",
+      "error": "Failed to import metadata",
+      "import": "Import",
+      "importing": "Importing metadata...",
+      "readFileError": "Failed to read file",
+      "success": "Metadata imported successfully",
+      "title": "Import from Metadata",
+      "uploadXml": "Or upload XML file",
+      "uploadXmlFile": "Please upload an XML file",
+      "urlPlaceholder": "https://idp.example.com/metadata"
+    },
+    "loading": "Loading SAML configuration...",
+    "settings": "SAML Settings",
+    "title": "SAML Configuration"
+  },
+  "service": {
+    "costPerDay": "Cost per day",
+    "costTrend": "Cost Trend",
+    "dailyAverage": "Daily Average",
+    "differentUsageTypes": "Different usage types",
+    "totalCost": "Total Cost",
+    "totalUsage": "Total Usage",
+    "usageTypeBreakdown": "Usage Type Breakdown",
+    "usageTypes": "Usage Types",
+    "usageUnits": "Usage units"
+  },
+  "sessions": {
+    "allRevoked": "Sessions revoked",
+    "allRevokedDescription": "All other sessions have been successfully revoked.",
+    "currentSession": "Current session",
+    "description": "Manage your active login sessions",
+    "expires": "Expires",
+    "ip": "IP:",
+    "lastActive": "Last active",
+    "loadError": "Failed to load sessions. Please try again later.",
+    "noSessions": "No active sessions found",
+    "revoke": "Revoke",
+    "revokeAllConfirmation": "Are you sure you want to revoke all other sessions? You will remain logged in on this device, but all other devices will need to log in again.",
+    "revokeAllOtherSessions": "Revoke All Other Sessions",
+    "revokeAllOthers": "Revoke All Others",
+    "revokeAllSessions": "Revoke All Sessions",
+    "revokeConfirmation": "Are you sure you want to revoke this session? The user will need to log in again.",
+    "revokeSession": "Revoke Session",
+    "revoked": "Session revoked",
+    "revokedDescription": "The session has been successfully revoked.",
+    "revoking": "Revoking...",
+    "title": "Active Sessions",
+    "unknownDevice": "Unknown Device"
+  },
+  "settings": {
+    "authSecurity": {
+      "mfa": {
+        "description": "Require two-factor authentication for all users",
+        "title": "Multi-Factor Authentication"
+      },
+      "passwordPolicy": {
+        "description": "Set minimum requirements for user passwords",
+        "title": "Password Policy"
+      },
+      "sessionTimeout": {
+        "description": "Automatically log out inactive users after specified time",
+        "title": "Session Timeout"
+      },
+      "sso": {
+        "description": "Configure SAML-based SSO for your organization",
+        "title": "Single Sign-On (SSO)"
+      }
+    },
+    "categories": {
+      "authSecurity": "Authentication & Security",
+      "integrations": "Integrations",
+      "organization": "Organization"
+    },
+    "title": "Settings"
+  },
+  "timezone": {
+    "description": "Select your timezone to display all dates and times in your local time",
+    "label": "Timezone",
+    "noTimezoneFound": "No timezone found.",
+    "regions": {
+      "asia": "Asia",
+      "australiaPacific": "Australia & Pacific",
+      "europe": "Europe",
+      "northAmerica": "North America"
+    },
+    "saved": "Timezone saved successfully",
+    "saving": "Saving...",
+    "searchPlaceholder": "Search timezones...",
+    "title": "Timezone Settings"
+  },
+  "users": {
+    "accessDenied": "Access Denied",
+    "accessDeniedMessage": "Only administrators can manage users.",
+    "addUser": "Add User",
+    "addUserDescription": "Add a new user to the system.",
+    "allUsersAcrossTenants": "All registered users across all tenants",
+    "createNewUser": "Create New User",
+    "createUser": "Create User",
+    "deleteConfirmation": "Are you sure you want to delete this user?",
+    "deleteConfirmationMessage": "Are you sure you want to delete this user? This action cannot be undone.",
+    "deleteUser": "Delete User",
+    "editUser": "Edit User",
+    "fields": {
+      "email": "Email",
+      "emailPlaceholder": "user@example.com",
+      "firstName": "First Name",
+      "firstNamePlaceholder": "John",
+      "lastName": "Last Name",
+      "lastNamePlaceholder": "Doe",
+      "name": "Name",
+      "namePlaceholder": "John Doe",
+      "password": "Password",
+      "passwordPlaceholder": "Enter password",
+      "phoneNumber": "Phone Number",
+      "phoneNumberPlaceholder": "+1234567890",
+      "role": "Role",
+      "tenant": "Tenant"
+    },
+    "leaveBlankForExistingPassword": "Leave blank to keep existing password",
+    "loadingTenants": "Loading tenants...",
+    "loadingUsers": "Loading users...",
+    "manageAcrossAllTenants": "Manage users across all tenants",
+    "manageWithinOrganization": "Manage users within your organization",
+    "noTenant": "N/A",
+    "noTenantsAvailable": "No tenants available",
+    "phoneNumberAutoVerified": "Phone numbers set by admin are automatically verified",
+    "roles": {
+      "admin": "Admin",
+      "systemAdmin": "System Admin",
+      "user": "User"
+    },
+    "saving": "Saving...",
+    "selectRole": "Select role",
+    "selectTenant": "Select tenant",
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive",
+      "locked": "Locked"
+    },
+    "table": {
+      "actions": "Actions",
+      "created": "Created",
+      "role": "Role",
+      "status": "Status",
+      "tenant": "Tenant",
+      "user": "User"
+    },
+    "title": "User Management",
+    "toast": {
+      "deleteUserError": "Failed to delete user",
+      "error": "An error occurred",
+      "userCreatedSuccess": "User created successfully",
+      "userDeletedSuccess": "User deleted successfully",
+      "userUpdatedSuccess": "User updated successfully"
+    },
+    "updateUser": "Update User",
+    "updateUserDescription": "Update user information and permissions.",
+    "usersWithinOrganization": "Users within your organization"
+  }
+}

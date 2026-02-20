@@ -1,0 +1,1298 @@
+{
+  "account": {
+    "description": "アカウントとセキュリティ設定の管理",
+    "phone": {
+      "add": "電話番号を追加",
+      "addAnother": "別の番号を追加",
+      "confirmRemove": "電話番号を削除してもよろしいですか？",
+      "current": "現在の電話番号",
+      "description": "通知と二要素認証のための電話番号管理",
+      "enterOtp": "認証コードを入力",
+      "errorInvalidFormat": "有効な電話番号を入力してください",
+      "errorInvalidOtp": "有効な6桁の認証コードを入力してください",
+      "errorRemove": "電話番号の削除に失敗しました",
+      "errorSendOtp": "認証コードの送信に失敗しました",
+      "errorUpdate": "電話番号の更新に失敗しました",
+      "errorVerify": "電話番号の認証に失敗しました",
+      "format": "国コードを含めて電話番号を入力してください（例：+819012345678）",
+      "otpSent": "携帯電話に認証コードが送信されました",
+      "otpSentTo": "{phone}にコードが送信されました",
+      "remove": "削除",
+      "removeSuccess": "電話番号が正常に削除されました",
+      "sendVerification": "認証コードを送信",
+      "title": "電話番号",
+      "unverified": "未認証",
+      "update": "電話番号を更新",
+      "verificationComplete": "電話番号の認証が完了しました！",
+      "verificationSuccess": "電話番号の認証が完了しました",
+      "verified": "認証済み",
+      "verify": "認証"
+    },
+    "profile": {
+      "description": "アカウントの詳細情報",
+      "email": "メール",
+      "name": "名前",
+      "phone": "電話番号",
+      "role": "ロール",
+      "tenant": "テナント",
+      "timezone": "タイムゾーン",
+      "title": "プロフィール情報"
+    },
+    "tabs": {
+      "profile": "プロフィール",
+      "security": "セキュリティ",
+      "sessions": "セッション"
+    },
+    "title": "アカウント設定"
+  },
+  "admin": {
+    "acrossAllTenants": "全テナント対象",
+    "active": "アクティブ",
+    "activeOrganizations": "アクティブな組織",
+    "activity": {
+      "buttons": {
+        "hideStats": "統計を非表示",
+        "refresh": "更新",
+        "showStats": "統計を表示"
+      },
+      "description": "システムアクティビティと監査イベントの表示",
+      "details": {
+        "action": "アクション",
+        "description": "説明",
+        "errorMessage": "エラーメッセージ",
+        "ipAddress": "IPアドレス",
+        "metadata": "メタデータ",
+        "noDescription": "説明なし",
+        "resource": "リソース",
+        "resourceId": "リソースID",
+        "status": "ステータス",
+        "system": "システム",
+        "time": "時間",
+        "title": "アクティビティ詳細",
+        "user": "ユーザー",
+        "userAgent": "ユーザーエージェント"
+      },
+      "filters": {
+        "action": "アクション",
+        "actions": {
+          "create": "作成",
+          "delete": "削除",
+          "execute": "実行",
+          "login": "ログイン",
+          "logout": "ログアウト",
+          "test": "テスト",
+          "update": "更新",
+          "view": "表示"
+        },
+        "allActions": "全アクション",
+        "allResources": "全リソース",
+        "allStatuses": "全ステータス",
+        "clearFilters": "フィルターをクリア",
+        "resource": "リソース",
+        "resources": {
+          "auth": "認証",
+          "emailSettings": "メール設定",
+          "report": "レポート",
+          "samlConfig": "SAML設定",
+          "tenant": "テナント",
+          "user": "ユーザー"
+        },
+        "search": "検索",
+        "searchPlaceholder": "説明を検索...",
+        "status": "ステータス",
+        "title": "フィルター"
+      },
+      "loading": "アクティビティログを読み込み中...",
+      "stats": {
+        "lastFailures": "最近の10件の失敗",
+        "mostActiveUser": "最もアクティブなユーザー",
+        "recentFailures": "最近の失敗",
+        "successRate": "成功率",
+        "times": "{count}回",
+        "totalActivities": "総アクティビティ {count}件",
+        "totalActivity": "総アクティビティ",
+        "uniqueUsers": "ユニークユーザー: {count}人"
+      },
+      "status": {
+        "failed": "失敗",
+        "success": "成功"
+      },
+      "table": {
+        "action": "アクション",
+        "actions": "アクション",
+        "description": "説明",
+        "ipAddress": "IPアドレス",
+        "next": "次へ",
+        "noDescription": "説明なし",
+        "pageOf": "ページ {current} / {total}",
+        "previous": "前へ",
+        "resource": "リソース",
+        "showingEntries": "{start}から{end}まで（全{total}件）",
+        "status": "ステータス",
+        "system": "システム",
+        "time": "時間",
+        "title": "アクティビティログ",
+        "user": "ユーザー"
+      },
+      "title": "アクティビティログ"
+    },
+    "commonTasks": "一般的な管理タスク",
+    "console": "管理コンソール",
+    "currentTenant": "現在のテナント",
+    "currentlyLoggedIn": "現在ログイン中",
+    "error": "エラー",
+    "inYourTenant": "あなたのテナント内",
+    "inactive": "非アクティブ",
+    "info": "情報",
+    "latestSystemEvents": "最新のシステムイベント",
+    "manageAllUsers": "全ユーザー管理",
+    "manageTenantUsers": "テナントユーザー管理",
+    "manageTenants": "テナント管理",
+    "manageTenantsDescription": "組織の追加、編集、削除",
+    "manageUsers": "ユーザー管理",
+    "metrics": {
+      "activeSessions": "アクティブセッション",
+      "reports": "レポート",
+      "totalTenants": "総テナント数",
+      "totalUsers": "総ユーザー数"
+    },
+    "navigation": {
+      "activityLog": "アクティビティログ",
+      "dashboard": "ダッシュボード",
+      "groups": {
+        "configuration": "設定",
+        "organization": "組織",
+        "overview": "概要",
+        "reports": "レポート＆ログ",
+        "security": "セキュリティ"
+      },
+      "permissions": "権限",
+      "scheduledReports": "定期レポート",
+      "sessions": "セッション",
+      "settings": "設定",
+      "system": {
+        "debug": "システムデバッグ",
+        "email": "システムメール",
+        "notifications": "システム通知",
+        "security": "システムセキュリティ",
+        "title": "システム設定"
+      },
+      "tenants": "テナント",
+      "users": "ユーザー"
+    },
+    "noDescription": "説明なし",
+    "noRecentActivity": "最近のアクティビティがありません",
+    "permissions": {
+      "actions": "アクション",
+      "add": "追加",
+      "addPermission": "権限を追加",
+      "adminOnly": "管理者のみ",
+      "allPermissions": "すべての権限",
+      "alreadyGranted": "既に付与済み",
+      "availablePermissions": "利用可能な権限",
+      "availablePermissionsDescription": "ユーザーに付与できる権限です",
+      "description": "テナント内のユーザーの追加権限を管理",
+      "failedToAddPermission": "権限の追加に失敗しました",
+      "failedToRemovePermission": "権限の削除に失敗しました",
+      "grantPermission": "権限を付与",
+      "grantPermissionsTo": "{email}に追加権限を付与",
+      "granting": "付与中...",
+      "noPermissions": "権限なし",
+      "noUsersFound": "ユーザーが見つかりません",
+      "permissionAddedSuccess": "権限が正常に追加されました",
+      "permissionRemovedSuccess": "権限が正常に削除されました",
+      "permissions": "権限",
+      "role": "ロール",
+      "searchUsersPlaceholder": "ユーザーを検索...",
+      "selectPermission": "権限を選択",
+      "title": "ユーザー権限",
+      "user": "ユーザー",
+      "users": "ユーザー",
+      "usersDescription": "ユーザーに権限を付与または取り消します。システム管理者はデフォルトですべての権限を持ちます。"
+    },
+    "quickActions": "クイックアクション",
+    "recentActivity": "最近のアクティビティ",
+    "reports": {
+      "createReport": "レポート作成",
+      "createScheduledReport": "定期レポート作成",
+      "deleteConfirm": {
+        "message": "このレポートを削除してもよろしいですか？この操作は元に戻せません。",
+        "title": "レポート削除"
+      },
+      "description": "自動レポートの作成と管理",
+      "editReport": "レポート編集",
+      "error": {
+        "emailSettingsWarning": "メール設定警告",
+        "emailSettingsWarningMessage": "メール設定を確認できませんでした。レポートは作成されますが、SMTPが適切に設定されていない場合、メール通知が機能しない可能性があります。",
+        "endDateAfterStart": "終了日は開始日より後である必要があります",
+        "enterCronExpression": "カスタム頻度には有効なCron式を入力してください",
+        "executionFailed": "実行失敗",
+        "failedToDeleteReport": "レポートの削除に失敗しました",
+        "failedToExecuteReport": "レポートの実行に失敗しました",
+        "failedToSaveReport": "レポートの保存に失敗しました",
+        "failedToUpdateReport": "レポートの更新に失敗しました",
+        "invalidDateRange": "無効な日付範囲",
+        "missingCronExpression": "Cron式がありません",
+        "selectBothDates": "カスタム範囲では開始日と終了日の両方を選択してください",
+        "smtpNotConfigured": "SMTP未設定",
+        "smtpNotConfiguredMessage": "メール通知が設定されていますが、SMTP設定が利用できません。レポートは作成されますが、メール通知が機能しない可能性があります。システムメール設定でSMTP設定を構成してください。"
+      },
+      "form": {
+        "cancel": "キャンセル",
+        "createReport": "レポート作成",
+        "customFrequency": "カスタム頻度（Cron式）",
+        "dayOfMonth": "日",
+        "dayOfWeek": "曜日",
+        "days": {
+          "friday": "金曜日",
+          "monday": "月曜日",
+          "saturday": "土曜日",
+          "sunday": "日曜日",
+          "thursday": "木曜日",
+          "tuesday": "火曜日",
+          "wednesday": "水曜日"
+        },
+        "description": "説明",
+        "endDate": "終了日",
+        "frequency": {
+          "custom": "カスタム",
+          "daily": "毎日",
+          "monthly": "毎月",
+          "weekly": "毎週"
+        },
+        "frequencyLabel": "頻度",
+        "notifications": {
+          "addEmail": "メール追加",
+          "addSlack": "Slack追加",
+          "addTelegram": "Telegram追加",
+          "emailAddress": "メールアドレス",
+          "slackWebhookHelp": "SlackのIncoming WebhooksアプリからWebhook URLを取得してください",
+          "slackWebhookUrl": "Slack WebhookURL",
+          "telegramBotToken": "Telegramボットトークン",
+          "telegramBotTokenHelp": "@BotFatherでボットを作成してトークンを取得してください",
+          "telegramChatId": "TelegramチャットID",
+          "telegramChatIdHelp": "@RawDataBotを使用してチャットIDを取得してください"
+        },
+        "notificationsLabel": "通知",
+        "ordinals": {
+          "first": "1日",
+          "nth": "{day}日",
+          "second": "2日",
+          "third": "3日"
+        },
+        "reportName": "レポート名",
+        "reportType": {
+          "costForecast": "コスト予測",
+          "costSummary": "コスト概要",
+          "serviceBreakdown": "サービス内訳"
+        },
+        "reportTypeLabel": "レポートタイプ",
+        "startDate": "開始日",
+        "time": "時刻",
+        "timeRange": {
+          "customRange": "カスタム範囲",
+          "last12Months": "過去12ヶ月",
+          "last14Days": "過去14日間",
+          "last30Days": "過去30日間",
+          "last60Days": "過去60日間",
+          "last6Months": "過去6ヶ月",
+          "last7Days": "過去7日間",
+          "last90Days": "過去90日間",
+          "lastMonth": "先月",
+          "lastQuarter": "前四半期",
+          "lastWeek": "先週",
+          "lastYear": "昨年",
+          "thisMonth": "今月",
+          "thisQuarter": "今四半期",
+          "thisWeek": "今週",
+          "thisYear": "今年",
+          "today": "今日",
+          "yesterday": "昨日"
+        },
+        "timeRangeLabel": "期間",
+        "updateReport": "レポート更新",
+        "waiting": "待機中..."
+      },
+      "loading": "定期レポートを読み込み中...",
+      "success": {
+        "reportCreated": "レポートが正常に作成されました",
+        "reportDeleted": "レポートが正常に削除されました",
+        "reportExecutionStarted": "レポートの実行が開始されました。完了時に通知を受け取ります。",
+        "reportStatusUpdated": "レポートステータスが正常に更新されました",
+        "reportUpdated": "レポートが正常に更新されました",
+        "title": "成功"
+      },
+      "table": {
+        "actions": "アクション",
+        "active": "アクティブ",
+        "frequency": "頻度",
+        "inactive": "非アクティブ",
+        "lastRun": "最終実行",
+        "name": "名前",
+        "never": "なし",
+        "nextRun": "次回実行",
+        "none": "なし",
+        "notifications": "通知",
+        "status": "ステータス",
+        "type": "種類"
+      },
+      "title": "定期レポート"
+    },
+    "save": "設定を保存",
+    "sessions": {
+      "accessDenied": "アクセスが拒否されました",
+      "accessDeniedDescription": "管理者のみがユーザーセッションを管理できます。",
+      "actions": "アクション",
+      "active": "アクティブ",
+      "activeOnly": "アクティブのみ",
+      "allSessions": "全セッション",
+      "allUsers": "全ユーザー",
+      "cardDescription": "システム全体のアクティブユーザーセッションを管理します。",
+      "cardTitle": "セッション管理",
+      "chromeBrowser": "Chromeブラウザ",
+      "descriptionAdmin": "テナント内の全ユーザーのアクティブセッションを管理します。",
+      "descriptionSystemAdmin": "システム全体の全アクティブユーザーセッションを管理します。",
+      "device": "デバイス",
+      "expires": "有効期限",
+      "filterByStatus": "ステータスでフィルター",
+      "filterByUser": "ユーザーでフィルター",
+      "firefoxBrowser": "Firefoxブラウザ",
+      "iPad": "iPad",
+      "iPhone": "iPhone",
+      "inactiveOnly": "非アクティブのみ",
+      "ipAddress": "IPアドレス",
+      "lastActive": "最終アクティブ",
+      "loading": "セッションを読み込み中...",
+      "mobileDevice": "モバイルデバイス",
+      "noName": "名前なし",
+      "noSessions": "アクティブセッションがありません",
+      "revokeAll": "全て取り消し",
+      "revokeAllSessions": "全セッション取り消し",
+      "revokeAllSessionsDescription": "全てのアクティブセッションを取り消しますか？全ユーザーが再ログインする必要があります。",
+      "revokeAllSessionsTitle": "全セッション取り消し",
+      "revokeSession": "セッション取り消し",
+      "revokeSessionDescription": "このセッションを取り消しますか？ユーザーが再ログインする必要があります。",
+      "revokeSessionTitle": "セッション取り消し",
+      "revoked": "取り消し済み",
+      "safariBrowser": "Safariブラウザ",
+      "searchPlaceholder": "ユーザーを検索...",
+      "status": "ステータス",
+      "title": "ユーザーセッション",
+      "unknown": "不明",
+      "unknownDevice": "不明なデバイス",
+      "webBrowser": "ウェブブラウザ"
+    },
+    "settings": {
+      "description": "{scope}の設定と環境設定の管理",
+      "sections": {
+        "authSecurity": {
+          "description": "認証方法とセキュリティ設定の管理",
+          "items": {
+            "passwordPolicy": {
+              "description": "パスワード要件と有効期限ルールの設定",
+              "name": "パスワードポリシー"
+            },
+            "samlSSO": {
+              "description": "IDプロバイダーによるシングルサインオンの設定",
+              "name": "SAML SSO設定"
+            }
+          },
+          "title": "認証とセキュリティ"
+        },
+        "integrations": {
+          "description": "外部サービス統合の設定",
+          "items": {
+            "emailConfig": {
+              "description": "メール通知用のSMTP設定の構成",
+              "name": "メール設定"
+            },
+            "webhookNotifications": {
+              "description": "コストアラート用のWebhookエンドポイントの設定",
+              "name": "Webhook通知"
+            }
+          },
+          "title": "統合"
+        },
+        "organization": {
+          "description": "組織設定の管理",
+          "items": {
+            "tenantInfo": {
+              "description": "組織名、ドメイン、連絡先の詳細を更新",
+              "name": "テナント情報"
+            },
+            "userManagement": {
+              "description": "ユーザー、ロール、権限の管理",
+              "name": "ユーザー管理"
+            }
+          },
+          "title": "組織"
+        }
+      },
+      "system": "システム",
+      "tenant": "テナント",
+      "title": "設定"
+    },
+    "success": "成功",
+    "switchTenant": "テナント切り替え",
+    "system": {
+      "debug": {
+        "accessDenied": {
+          "description": "システム管理者のみがこのページにアクセスできます。",
+          "title": "アクセス拒否"
+        },
+        "config": {
+          "description": "すべての環境変数（合計{total}個、{shown}個表示）",
+          "errors": {
+            "adjustFilters": "フィルターを調整するか、データを更新してください。",
+            "noConfigurations": "設定が見つかりません"
+          },
+          "filters": {
+            "allCategories": "すべてのカテゴリ",
+            "category": "カテゴリ",
+            "clearFilters": "フィルターをクリア",
+            "search": "検索",
+            "searchPlaceholder": "キーまたは説明を検索...",
+            "showSensitive": "機密変数を表示"
+          },
+          "table": {
+            "configurationKey": "設定キー",
+            "description": "説明",
+            "sensitive": "機密",
+            "value": "値"
+          },
+          "title": "システム設定",
+          "variableCount": "（{count}個の変数）"
+        },
+        "database": {
+          "cards": {
+            "activeConnections": "アクティブ接続",
+            "connectionStatus": "接続状態",
+            "databaseSize": "データベースサイズ",
+            "utilization": "% 使用率"
+          },
+          "description": "データベースヘルスとパフォーマンスの監視",
+          "errors": {
+            "noStatus": "データベース状態情報がありません",
+            "retrieveFailed": "データベース情報の取得に失敗しました。"
+          },
+          "tables": {
+            "rowCount": "行数",
+            "size": "サイズ",
+            "tableName": "テーブル名",
+            "title": "データベーステーブル"
+          },
+          "title": "データベース状態"
+        },
+        "description": "システムコンポーネントのデバッグと監視",
+        "jobLogs": {
+          "description": "ジョブ{jobId}の詳細実行履歴とログ",
+          "errors": {
+            "noLogs": "利用可能なログがありません"
+          },
+          "executionHistory": {
+            "table": {
+              "completed": "完了",
+              "duration": "期間",
+              "instance": "インスタンス",
+              "started": "開始",
+              "status": "ステータス"
+            },
+            "title": "実行履歴"
+          },
+          "jobDetails": {
+            "created": "作成日",
+            "error": "エラー",
+            "payload": "ペイロード",
+            "priority": "優先度",
+            "scheduledFor": "予定日時",
+            "status": "ステータス",
+            "tenant": "テナント",
+            "title": "ジョブ詳細",
+            "type": "タイプ"
+          },
+          "title": "ジョブ実行ログ"
+        },
+        "messages": {
+          "jobCancelFailed": "ジョブのキャンセルに失敗しました",
+          "jobCancelledSuccess": "ジョブが正常にキャンセルされました",
+          "jobPauseFailed": "ジョブの一時停止に失敗しました",
+          "jobPausedSuccess": "ジョブが正常に一時停止されました",
+          "jobResumeFailed": "ジョブの再開に失敗しました",
+          "jobResumedSuccess": "ジョブが正常に再開されました",
+          "jobTriggerFailed": "ジョブのトリガーに失敗しました",
+          "jobTriggeredSuccess": "ジョブが正常にトリガーされました",
+          "schedulerStartFailed": "スケジューラーの起動に失敗しました",
+          "schedulerStartedSuccess": "スケジューラーが正常に起動しました",
+          "schedulerStopFailed": "スケジューラーの停止に失敗しました",
+          "schedulerStoppedSuccess": "スケジューラーが正常に停止しました"
+        },
+        "scheduler": {
+          "actions": {
+            "start": "スケジューラーを起動",
+            "stop": "スケジューラーを停止"
+          },
+          "autoRefresh": "自動更新",
+          "cards": {
+            "activeTasks": "アクティブタスク",
+            "jobQueue": "ジョブキュー",
+            "jobStats": {
+              "failed": "{count}件失敗",
+              "pending": "{count}件待機中",
+              "running": "{count}件実行中"
+            },
+            "schedulerStatus": "スケジューラー状態",
+            "successRate": "成功率",
+            "tasksSummary": "{active}件がアクティブ、{paused}件が一時停止"
+          },
+          "errors": {
+            "loadFailed": "スケジューラーデータの読み込みに失敗しました",
+            "tryAgain": "後でもう一度お試しください"
+          },
+          "jobTypeDistribution": {
+            "title": "ジョブタイプの分布"
+          },
+          "recentJobs": {
+            "description": "キュー内のジョブと最近実行されたジョブ",
+            "table": {
+              "actions": "アクション",
+              "created": "作成日",
+              "priority": "優先度",
+              "scheduledFor": "予定日時",
+              "status": "ステータス",
+              "tenant": "テナント",
+              "type": "タイプ"
+            },
+            "title": "最近のジョブ"
+          },
+          "scheduledTasks": {
+            "description": "cronジョブとスケジュールされたレポート",
+            "table": {
+              "actions": "アクション",
+              "lastRun": "最終実行",
+              "never": "なし",
+              "nextRun": "次回実行",
+              "schedule": "スケジュール",
+              "status": "ステータス",
+              "taskName": "タスク名",
+              "type": "タイプ"
+            },
+            "title": "スケジュールされたタスク"
+          },
+          "status": {
+            "description": "リアルタイムスケジューラー監視",
+            "notInitialized": "スケジューラーが初期化されていません",
+            "running": "実行中",
+            "stopped": "停止",
+            "title": "スケジューラー状態",
+            "uptime": "稼働時間:"
+          }
+        },
+        "system": {
+          "cards": {
+            "connectionStatus": "接続状態",
+            "cpuUsage": "CPU使用量",
+            "currentLoad": "現在の負荷",
+            "diskUsage": "ディスク使用量",
+            "memoryUsage": "メモリ使用量",
+            "networkStatus": "ネットワーク状態",
+            "uptime": "稼働時間"
+          },
+          "description": "システムヘルスとパフォーマンスの監視",
+          "errors": {
+            "noStatus": "システム状態情報がありません",
+            "retrieveFailed": "システム情報の取得に失敗しました。"
+          },
+          "title": "システム状態"
+        },
+        "tabs": {
+          "config": "設定",
+          "database": "DB状態",
+          "scheduler": "スケジューラーデバッグ",
+          "system": "システム状態"
+        },
+        "title": "システムデバッグ"
+      },
+      "email": {
+        "buttons": {
+          "saveSettings": "設定を保存",
+          "saving": "保存中...",
+          "sendTestEmail": "テストメールを送信",
+          "sending": "送信中..."
+        },
+        "description": "システム全体のメール設定を構成",
+        "form": {
+          "enterPassword": "パスワードを入力",
+          "fromEmail": "送信元メールアドレス",
+          "fromEmailPlaceholder": "noreply@example.com",
+          "fromName": "送信者名",
+          "fromNamePlaceholder": "OpsNow Platform",
+          "hide": "非表示",
+          "leaveBlankToKeepCurrent": "現在の値を保持する場合は空白のままにしてください",
+          "show": "表示",
+          "smtpHost": "SMTPホスト",
+          "smtpHostPlaceholder": "smtp.example.com",
+          "smtpPassword": "SMTPパスワード",
+          "smtpPort": "SMTPポート",
+          "smtpUsername": "SMTPユーザー名",
+          "smtpUsernamePlaceholder": "username@example.com",
+          "useSslTls": "SSL/TLSを使用（通常ポート465で使用）"
+        },
+        "loading": "メール設定を読み込み中...",
+        "security": {
+          "notes": {
+            "appSpecificPasswords": "Gmailまたは2FAが有効な他のプロバイダーではアプリ固有のパスワードを使用してください",
+            "encrypted": "SMTP認証情報は暗号化されてデータベースに安全に保存されます",
+            "productionService": "本番環境では、SendGridやAmazon SESなどの専用メールサービスの使用を検討してください",
+            "testConfiguration": "メール通知を有効にする前に設定をテストしてください"
+          },
+          "title": "メールセキュリティに関する注意事項"
+        },
+        "settings": {
+          "description": "システムメールと通知送信のためのSMTP設定を構成",
+          "enableEmail": "メール機能を有効にする",
+          "title": "メール設定"
+        },
+        "status": {
+          "disabled": "無効",
+          "enabled": "有効"
+        },
+        "testEmail": {
+          "placeholder": "test@example.com",
+          "title": "メール設定のテスト"
+        },
+        "title": "システムメール設定",
+        "toast": {
+          "testEmailError": "テストメールの送信に失敗しました",
+          "testEmailSuccess": "テストメールが正常に送信されました",
+          "updateError": "メール設定の更新に失敗しました",
+          "updateSuccess": "メール設定が正常に更新されました"
+        },
+        "validation": {
+          "requiredFields": "すべての必須フィールドに入力してください",
+          "testEmailRequired": "テストメールアドレスを入力してください"
+        }
+      },
+      "notifications": {
+        "buttons": {
+          "saveSettings": "設定を保存",
+          "saving": "保存中..."
+        },
+        "common": {
+          "hide": "非表示",
+          "show": "表示"
+        },
+        "description": "システム全体の通知チャンネルを設定",
+        "email": {
+          "enable": "メール通知を有効にする",
+          "requiresConfiguration": "最初にメール設定が必要です",
+          "title": "メール通知"
+        },
+        "guide": {
+          "slack": {
+            "step1": "api.slack.comでSlackアプリを作成",
+            "step2": "Incoming Webhooksを有効化",
+            "step3": "ワークスペースにWebhookを追加",
+            "step4": "Webhook URLをコピーしてここに貼り付け",
+            "title": "Slack Webhook"
+          },
+          "telegram": {
+            "step1": "Telegramで@BotFatherにメッセージを送信",
+            "step2": "/newbotで新しいボットを作成",
+            "step3": "ボットトークンをコピーしてここに貼り付け",
+            "step4": "ユーザーは通知を受信するにはボットとチャットを開始する必要があります",
+            "title": "Telegramボット"
+          },
+          "title": "連携設定ガイド"
+        },
+        "loading": "通知設定を読み込み中...",
+        "messages": {
+          "updateError": "通知設定の更新に失敗しました",
+          "updateSuccess": "通知設定が正常に更新されました"
+        },
+        "settings": {
+          "description": "レポートとアラートのシステム通知送信方法を設定",
+          "enableSystemNotifications": "システム通知を有効にする",
+          "title": "通知設定"
+        },
+        "slack": {
+          "configuredPlaceholder": "***設定済み*** (更新するには新しいURLを入力)",
+          "enable": "Slack通知を有効にする",
+          "title": "Slack連携",
+          "webhookPlaceholder": "https://hooks.slack.com/services/...",
+          "webhookUrl": "Slack Webhook URL"
+        },
+        "status": {
+          "disabled": "無効",
+          "enabled": "有効"
+        },
+        "telegram": {
+          "botToken": "Telegramボットトークン",
+          "configuredPlaceholder": "***設定済み*** (更新するには新しいトークンを入力)",
+          "enable": "Telegram通知を有効にする",
+          "title": "Telegram連携",
+          "tokenPlaceholder": "123456789:ABCdefGHIjklMNOpqrsTUVwxyz..."
+        },
+        "title": "システム通知設定",
+        "validation": {
+          "slackWebhookRequired": "Slackが有効な場合、Slack Webhook URLが必要です",
+          "telegramTokenRequired": "Telegramが有効な場合、Telegramボットトークンが必要です"
+        }
+      },
+      "security": {
+        "buttons": {
+          "save": "セキュリティ設定を保存",
+          "saving": "保存中..."
+        },
+        "description": "システムのセキュリティポリシーとデフォルト設定",
+        "generalSettings": {
+          "defaultTimezone": {
+            "description": "新規ユーザーとシステムプロセスのデフォルトタイムゾーン",
+            "label": "デフォルトタイムゾーン"
+          },
+          "description": "システム全体のデフォルトと地域設定",
+          "title": "一般設定"
+        },
+        "loading": "セキュリティ設定を読み込み中...",
+        "passwordPolicy": {
+          "description": "すべてのユーザーのパスワード要件を設定",
+          "minLength": {
+            "label": "最小パスワード長"
+          },
+          "requirements": {
+            "label": "パスワード要件",
+            "lowercase": "小文字必須 (a-z)",
+            "numbers": "数字必須 (0-9)",
+            "symbols": "特殊文字必須 (!@#$%^&*)",
+            "uppercase": "大文字必須 (A-Z)"
+          },
+          "title": "パスワードポリシー"
+        },
+        "sessionManagement": {
+          "description": "ユーザーセッションポリシーの設定",
+          "maxLoginAttempts": {
+            "description": "アカウントロック前の失敗したログイン試行回数",
+            "label": "最大ログイン試行回数"
+          },
+          "sessionTimeout": {
+            "description": "ユーザーセッションが有効な期間（最小5分）",
+            "label": "セッションタイムアウト（秒）"
+          },
+          "title": "セッション管理"
+        },
+        "sessionTimeout": {
+          "hoursMinutes": "{hours, plural, =1 {#時間} other {#時間}}{minutes, plural, =0 {} other { #分}}",
+          "minutes": "{minutes, plural, =1 {#分} other {#分}}"
+        },
+        "title": "システムセキュリティ設定",
+        "toast": {
+          "updateError": "セキュリティ設定の更新に失敗しました",
+          "updateSuccess": "セキュリティ設定が正常に更新されました"
+        },
+        "totp": {
+          "accessDenied": "ここで二要素認証を管理できるのは管理者のみです。",
+          "apiError": {
+            "codeLabel": "エラーコード:",
+            "messageLabel": "エラーメッセージ:",
+            "unknownCode": "UNKNOWN_ERROR",
+            "validationCode": "VALIDATION_ERROR"
+          },
+          "buttons": {
+            "confirm": "確認して有効化",
+            "disable": "二要素認証を無効化",
+            "regenerateRecoveryCodes": "リカバリーコードを再生成",
+            "startEnrollment": "登録を開始"
+          },
+          "confirm": {
+            "label": "認証アプリコード",
+            "placeholder": "6桁コードを入力"
+          },
+          "description": "特権アクセスのためのTOTPベース二要素認証を登録・管理します。",
+          "disable": {
+            "codeLabel": "TOTPコード",
+            "codePlaceholder": "TOTPコードを入力",
+            "description": "現在の認証コードまたはリカバリーコードでTOTPを無効化できます。",
+            "recoveryCodeLabel": "リカバリーコード",
+            "recoveryCodePlaceholder": "リカバリーコードを入力",
+            "title": "無効化"
+          },
+          "enroll": {
+            "description": "シークレットを生成し認証アプリに登録後、最初のコードで確認してください。",
+            "otpauthUri": "OTPAuth URI",
+            "secret": "共有シークレット",
+            "title": "登録"
+          },
+          "loading": "セキュリティ設定を読み込み中...",
+          "messages": {
+            "errorTitle": "リクエストに失敗しました",
+            "successTitle": "リクエストが完了しました"
+          },
+          "recoveryCodes": {
+            "description": "リカバリーコードを安全に保管してください。各コードは1回だけ使用できます。",
+            "shownOnceWarning": "リカバリーコードは一度だけ表示されます。今すぐ安全な場所に保存してください。",
+            "title": "リカバリーコード"
+          },
+          "status": {
+            "disabled": "二要素認証は無効です",
+            "disabledDescription": "特権APIへアクセスする前に登録が必要です。",
+            "enabled": "二要素認証は有効です",
+            "enabledDescription": "特権APIアクセスはTOTPで保護されています。",
+            "title": "状態"
+          },
+          "title": "二要素認証 (TOTP)",
+          "toast": {
+            "confirmed": "二要素認証が有効になりました",
+            "disabled": "二要素認証が無効になりました",
+            "enrollStarted": "TOTP登録を開始しました",
+            "recoveryCodesRegenerated": "リカバリーコードを再生成しました"
+          },
+          "validation": {
+            "confirmCodeRequired": "先に認証コードを入力してください",
+            "disableCredentialRequired": "TOTPコードまたはリカバリーコードのいずれかを入力してください"
+          }
+        }
+      }
+    },
+    "systemAdmin": "システム管理者",
+    "tenantAdmin": "テナント管理者",
+    "tenants": {
+      "accessDenied": "アクセスが拒否されました",
+      "accessDeniedMessage": "システム管理者のみがテナントを管理できます。",
+      "addTenant": "テナントを追加",
+      "addTenantDescription": "アクセス権を持つ新しいテナント組織を追加します。",
+      "createNewTenant": "新しいテナントを作成",
+      "deleteConfirmation": "このテナントを削除してもよろしいですか？この操作は元に戻せません。",
+      "deleteTenant": "テナントを削除",
+      "description": "組織と 設定の管理",
+      "editTenant": "テナントを編集",
+      "failedToDeleteTenant": "テナントの削除に失敗しました",
+      "fields": {
+        "domain": "ドメイン",
+        "name": "名前"
+      },
+      "loadingTenants": "テナントを読み込み中...",
+      "tenantCreatedSuccess": "テナントが正常に作成されました",
+      "tenantDeletedSuccess": "テナントが正常に削除されました",
+      "tenantUpdatedSuccess": "テナントが正常に更新されました",
+      "title": "テナント管理",
+      "updateTenantDescription": "テナント情報と 設定を更新します。"
+    },
+    "title": "管理ダッシュボード",
+    "validation": {
+      "error": "バリデーションエラー"
+    },
+    "viewAllActivity": "すべてのアクティビティを表示",
+    "welcome": "管理コンソールへようこそ"
+  },
+  "auth": {
+    "accountLocked": "複数回の失敗によりアカウントがロックされました",
+    "authenticationFailed": "認証に失敗しました。認証情報を確認してください。",
+    "email": "メール",
+    "invalidCredentials": "無効なメールまたはパスワード",
+    "loggingOut": "ログアウト中...",
+    "loginWithSSO": "SSOでログイン",
+    "logout": "ログアウト",
+    "organizationDomain": "組織ドメイン",
+    "password": "パスワード",
+    "sessionExpired": "セッションが期限切れです。再度サインインしてください。",
+    "signIn": "OpsNowプラットフォームにサインイン",
+    "signInButton": "サインイン",
+    "signInDescription": "アカウントにアクセスするための認証情報を入力してください",
+    "signInWithSSO": "SSOでサインイン",
+    "ssoDescription": "SSOで続行するには、組織のドメインを入力してください",
+    "ssoNotConfigured": "このドメインにはSSOが設定されていません"
+  },
+  "common": {
+    "actions": "アクション",
+    "active": "アクティブ",
+    "all": "すべて",
+    "back": "戻る",
+    "cancel": "キャンセル",
+    "close": "閉じる",
+    "comingSoon": "近日公開",
+    "configure": "設定",
+    "confirmPassword": "パスワード確認",
+    "copy": "コピー",
+    "created": "作成日",
+    "delete": "削除",
+    "description": "説明",
+    "disabled": "無効",
+    "edit": "編集",
+    "email": "メール",
+    "enabled": "有効",
+    "error": "エラー",
+    "export": "エクスポート",
+    "filter": "フィルター",
+    "inactive": "非アクティブ",
+    "loading": "読み込み中...",
+    "name": "名前",
+    "next": "次へ",
+    "no": "いいえ",
+    "notAvailable": "該当なし",
+    "notSet": "設定されていません",
+    "ok": "OK",
+    "optional": "任意",
+    "password": "パスワード",
+    "previous": "前へ",
+    "refresh": "更新",
+    "required": "必須",
+    "save": "保存",
+    "search": "検索",
+    "status": "ステータス",
+    "tenantDefault": "テナントデフォルト",
+    "timeRange": {
+      "12h": "過去12時間",
+      "1h": "過去1時間",
+      "24h": "過去24時間",
+      "3d": "過去3日間",
+      "3h": "過去3時間",
+      "6h": "過去6時間",
+      "7d": "過去7日間"
+    },
+    "updated": "更新日",
+    "yes": "はい"
+  },
+  "costTable": {
+    "cost": "コスト",
+    "percentage": "割合",
+    "service": "サービス",
+    "total": "合計"
+  },
+  "credentials": {
+    "adminCanConfigure": " 管理者として、これらの設定を構成できます。",
+    "askAdministrator": "{service}の設定を行うよう管理者に依頼してください。",
+    "configurationMissing": "設定がありません",
+    "configurationRequired": "設定が必要です",
+    "configure": "設定",
+    "contactAdministrator": " 必要な認証情報を設定するには、管理者に連絡してください。",
+    "notConfigured": "認証情報が組織に対して設定されていません。",
+    "whatYouNeed": "必要なもの："
+  },
+  "dashboard": {
+    "activeServices": "アクティブなサービス",
+    "costPerDay": "1日あたりのコスト",
+    "costTrend": "コスト推移",
+    "dailyAverage": "日平均",
+    "granularity": "粒度",
+    "selectPeriod": "期間を選択",
+    "serviceBreakdown": "サービス内訳",
+    "servicesUsed": "使用サービス",
+    "sidebar": {
+      "loggedInAs": "ログイン中",
+      "permissions": "権限",
+      "role": "ロール"
+    },
+    "timeRanges": {
+      "currentMonth": "今月",
+      "daily": "日次",
+      "last30Days": "過去30日間",
+      "last7Days": "過去7日間",
+      "last90Days": "過去90日間",
+      "monthly": "月次"
+    },
+    "title": "コストダッシュボード",
+    "topService": "トップサービス",
+    "totalCost": "総コスト",
+    "welcome": "おかえりなさい"
+  },
+  "dateTime": {
+    "date": "日付",
+    "dateFormat": "YYYY/MM/DD",
+    "dateTimeFormat": "YYYY/MM/DD HH:mm",
+    "lastMonth": "先月",
+    "lastWeek": "先週",
+    "thisMonth": "今月",
+    "thisWeek": "今週",
+    "timeFormat": "HH:mm",
+    "today": "今日",
+    "weekdays": {
+      "fri": "金",
+      "mon": "月",
+      "sat": "土",
+      "sun": "日",
+      "thu": "木",
+      "tue": "火",
+      "wed": "水"
+    },
+    "yesterday": "昨日"
+  },
+  "emailConfig": {
+    "active": "アクティブ",
+    "addEmailConfiguration": "メール設定を追加",
+    "configDeleteError": "メール設定の削除に失敗しました",
+    "configDeletedSuccess": "メール設定が正常に削除されました",
+    "configSaveError": "メール設定の保存に失敗しました",
+    "configSavedSuccess": "メール設定が正常に保存されました",
+    "deleteConfiguration": "設定を削除",
+    "deleteConfirmation": "メール設定を削除してもよろしいですか？この操作は元に戻せず、このテナントのすべてのメール通知が無効になります。",
+    "deleteEmailConfiguration": "メール設定を削除",
+    "deleting": "削除中...",
+    "description": "テナントのスケジュールレポートメール送信のためのSMTP設定",
+    "editConfiguration": "設定を編集",
+    "enableEmailNotifications": "メール通知を有効にする",
+    "enterEmailPlaceholder": "テストするメールアドレスを入力",
+    "enterPassword": "パスワードを入力",
+    "enterTestEmailError": "テストメールアドレスを入力してください",
+    "fromEmail": "送信元メール",
+    "fromName": "送信者名",
+    "hasPassword": "••••••••",
+    "inactive": "非アクティブ",
+    "lastTested": "最終テスト",
+    "leaveBlankToKeepExisting": "既存の値を保持する場合は空白のままにしてください",
+    "loading": "メール設定を読み込み中...",
+    "neverTested": "テストなし",
+    "noConfigDescription": "スケジュールレポートのメール通知を有効にするには、SMTPサーバーを設定してください。",
+    "noConfigurationFound": "メール設定が見つかりません",
+    "notConfigured": "未設定",
+    "portOptions": {
+      "25": "25（標準）",
+      "2525": "2525（代替）",
+      "465": "465（SSL/TLS）",
+      "587": "587（STARTTLS）"
+    },
+    "saveConfiguration": "設定を保存",
+    "saving": "保存中...",
+    "security": "セキュリティ",
+    "sendTestEmail": "テストメールを送信",
+    "smtpConfigDescription": "メール通知送信のためのSMTPサーバー設定を構成します",
+    "smtpConfiguration": "SMTP設定",
+    "smtpHost": "SMTPホスト",
+    "smtpPassword": "SMTPパスワード",
+    "smtpPort": "SMTPポート",
+    "smtpUser": "SMTPユーザー名",
+    "testEmail": "テストメール",
+    "testEmailAddress": "テストメールアドレス",
+    "testEmailConfiguration": "メール設定のテスト",
+    "testEmailDescription": "SMTP設定が正しく動作しているか確認するためにテストメールを送信します。",
+    "testEmailSentSuccess": "テストメールが正常に送信されました！",
+    "testing": "送信中...",
+    "title": "メール設定",
+    "useSslTls": "SSL/TLSを使用（ポート465で必須）"
+  },
+  "errors": {
+    "createFailed": "リソースの作成に失敗しました",
+    "deleteFailed": "リソースの削除に失敗しました",
+    "duplicateEntry": "このエントリは既に存在します",
+    "forbidden": "アクセスが禁止されています",
+    "generic": "エラーが発生しました。もう一度お試しください。",
+    "genericError": "エラーが発生しました",
+    "invalidInput": "無効な入力が提供されました",
+    "networkError": "ネットワークエラー。接続を確認してください。",
+    "notFound": "リソースが見つかりません",
+    "serverError": "内部サーバーエラー",
+    "sessionExpired": "セッションの有効期限が切れました。再度サインインしてください。",
+    "unauthorized": "この操作を実行する権限がありません",
+    "updateFailed": "リソースの更新に失敗しました",
+    "validation": "検証エラー"
+  },
+  "navigation": {
+    "adminConsole": "管理コンソール",
+    "appName": "OpsNowプラットフォーム",
+    "costs": "コスト",
+    "dashboard": "ダッシュボード",
+    "logout": "ログアウト",
+    "myAccount": "マイアカウント",
+    "reports": "レポート",
+    "settings": "設定",
+    "timezoneSettings": "タイムゾーン設定"
+  },
+  "saml": {
+    "actions": {
+      "copiedToClipboard": "クリップボードにコピーされました",
+      "saveConfiguration": "構成を保存",
+      "saving": "保存中...",
+      "testConfiguration": "SAML構成をテスト",
+      "testInstructions": "テスト手順",
+      "updateError": "SAML構成の更新に失敗しました",
+      "updateSuccess": "SAML構成が正常に更新されました"
+    },
+    "advanced": {
+      "attributeMapping": "属性マッピング",
+      "clockSkew": "クロックスキュー（ms）",
+      "digestAlgorithm": "ダイジェストアルゴリズム",
+      "digestAlgorithmPlaceholder": "sha256",
+      "emailAttribute": "メール属性",
+      "emailAttributePlaceholder": "email",
+      "nameAttribute": "名前属性",
+      "nameAttributePlaceholder": "name",
+      "nameIdFormat": "名前ID形式",
+      "nameIdFormatPlaceholder": "urn:oasis:names:tc:SAML:1.1:nameid-format:emailAddress",
+      "signatureAlgorithm": "署名アルゴリズム",
+      "signatureAlgorithmPlaceholder": "sha256",
+      "title": "詳細設定"
+    },
+    "description": "このテナントのSAML SSOを構成",
+    "disabled": "SAML無効",
+    "enabled": "SAML有効",
+    "fields": {
+      "callbackUrl": "コールバックURL",
+      "certificate": "X.509証明書",
+      "certificatePlaceholder": "-----BEGIN CERTIFICATE-----\n...\n-----END CERTIFICATE-----",
+      "entryPoint": "IdPエントリーポイント",
+      "entryPointPlaceholder": "https://your-idp.com/saml/sso",
+      "issuer": "発行者（エンティティID）",
+      "issuerDescription": "アプリケーションの一意識別子",
+      "issuerPlaceholder": "https://your-app.com/saml/metadata",
+      "metadataUrl": "メタデータURL",
+      "serviceProviderMetadata": "サービスプロバイダーメタデータ"
+    },
+    "importMetadata": {
+      "enterUrl": "メタデータURLを入力してください",
+      "error": "メタデータのインポートに失敗しました",
+      "import": "インポート",
+      "importing": "メタデータをインポート中...",
+      "readFileError": "ファイルの読み取りに失敗しました",
+      "success": "メタデータが正常にインポートされました",
+      "title": "メタデータからインポート",
+      "uploadXml": "またはXMLファイルをアップロード",
+      "uploadXmlFile": "XMLファイルをアップロードしてください",
+      "urlPlaceholder": "https://idp.example.com/metadata"
+    },
+    "loading": "SAML構成を読み込み中...",
+    "settings": "SAML設定",
+    "title": "SAML構成"
+  },
+  "service": {
+    "costPerDay": "1日あたりのコスト",
+    "costTrend": "コスト推移",
+    "dailyAverage": "日平均",
+    "differentUsageTypes": "異なる使用タイプ",
+    "totalCost": "総コスト",
+    "totalUsage": "総使用量",
+    "usageTypeBreakdown": "使用タイプ別内訳",
+    "usageTypes": "使用タイプ",
+    "usageUnits": "使用単位"
+  },
+  "sessions": {
+    "allRevoked": "セッション取り消し済み",
+    "allRevokedDescription": "他のすべてのセッションが正常に取り消されました。",
+    "currentSession": "現在のセッション",
+    "description": "アクティブなログインセッションの管理",
+    "expires": "有効期限",
+    "ip": "IP:",
+    "lastActive": "最終アクティブ",
+    "loadError": "セッションの読み込みに失敗しました。後でもう一度お試しください。",
+    "noSessions": "アクティブなセッションが見つかりません",
+    "revoke": "取り消し",
+    "revokeAllConfirmation": "他のすべてのセッションを取り消してもよろしいですか？このデバイスではログイン状態が維持されますが、他のすべてのデバイスで再度ログインする必要があります。",
+    "revokeAllOtherSessions": "他のすべてのセッションを取り消し",
+    "revokeAllOthers": "他のすべてを取り消し",
+    "revokeAllSessions": "すべてのセッションを取り消し",
+    "revokeConfirmation": "このセッションを取り消してもよろしいですか？ユーザーは再度ログインする必要があります。",
+    "revokeSession": "セッションを取り消し",
+    "revoked": "セッション取り消し済み",
+    "revokedDescription": "セッションが正常に取り消されました。",
+    "revoking": "取り消し中...",
+    "title": "アクティブセッション",
+    "unknownDevice": "不明なデバイス"
+  },
+  "settings": {
+    "authSecurity": {
+      "mfa": {
+        "description": "すべてのユーザーに二要素認証を要求",
+        "title": "多要素認証"
+      },
+      "passwordPolicy": {
+        "description": "ユーザーパスワードの最小要件を設定",
+        "title": "パスワードポリシー"
+      },
+      "sessionTimeout": {
+        "description": "指定時間後に非アクティブユーザーを自動的にログアウト",
+        "title": "セッションタイムアウト"
+      },
+      "sso": {
+        "description": "組織のSAMLベースSSOを設定",
+        "title": "シングルサインオン（SSO）"
+      }
+    },
+    "categories": {
+      "authSecurity": "認証とセキュリティ",
+      "integrations": "統合",
+      "organization": "組織"
+    },
+    "title": "設定"
+  },
+  "timezone": {
+    "description": "すべての日付と時刻をローカルタイムで表示するタイムゾーンを選択してください",
+    "label": "タイムゾーン",
+    "noTimezoneFound": "タイムゾーンが見つかりません。",
+    "regions": {
+      "asia": "アジア",
+      "australiaPacific": "オーストラリア・太平洋",
+      "europe": "ヨーロッパ",
+      "northAmerica": "北アメリカ"
+    },
+    "saved": "タイムゾーンが正常に保存されました",
+    "saving": "保存中...",
+    "searchPlaceholder": "タイムゾーンを検索...",
+    "title": "タイムゾーン設定"
+  },
+  "users": {
+    "accessDenied": "アクセスが拒否されました",
+    "accessDeniedMessage": "管理者のみがユーザーを管理できます。",
+    "addUser": "ユーザー追加",
+    "addUserDescription": "システムに新しいユーザーを追加します。",
+    "allUsersAcrossTenants": "全テナントの登録ユーザー",
+    "createNewUser": "新規ユーザー作成",
+    "createUser": "ユーザー作成",
+    "deleteConfirmation": "このユーザーを削除してもよろしいですか？",
+    "deleteConfirmationMessage": "このユーザーを削除してもよろしいですか？この操作は元に戻せません。",
+    "deleteUser": "ユーザー削除",
+    "editUser": "ユーザー編集",
+    "fields": {
+      "email": "メール",
+      "emailPlaceholder": "user@example.com",
+      "firstName": "名",
+      "firstNamePlaceholder": "太郎",
+      "lastName": "姓",
+      "lastNamePlaceholder": "山田",
+      "name": "名前",
+      "namePlaceholder": "山田太郎",
+      "password": "パスワード",
+      "passwordPlaceholder": "パスワードを入力",
+      "phoneNumber": "電話番号",
+      "phoneNumberPlaceholder": "+81312345678",
+      "role": "ロール",
+      "tenant": "テナント"
+    },
+    "leaveBlankForExistingPassword": "既存のパスワードを維持する場合は空白のままにしてください",
+    "loadingTenants": "テナントを読み込み中...",
+    "loadingUsers": "ユーザーを読み込み中...",
+    "manageAcrossAllTenants": "全テナントのユーザーを管理",
+    "manageWithinOrganization": "組織内のユーザーを管理",
+    "noTenant": "なし",
+    "noTenantsAvailable": "利用可能なテナントがありません",
+    "phoneNumberAutoVerified": "管理者が設定した電話番号は自動的に認証されます",
+    "roles": {
+      "admin": "管理者",
+      "systemAdmin": "システム管理者",
+      "user": "ユーザー"
+    },
+    "saving": "保存中...",
+    "selectRole": "ロールを選択",
+    "selectTenant": "テナントを選択",
+    "status": {
+      "active": "アクティブ",
+      "inactive": "非アクティブ",
+      "locked": "ロック中"
+    },
+    "table": {
+      "actions": "アクション",
+      "created": "作成日",
+      "role": "ロール",
+      "status": "ステータス",
+      "tenant": "テナント",
+      "user": "ユーザー"
+    },
+    "title": "ユーザー管理",
+    "toast": {
+      "deleteUserError": "ユーザーの削除に失敗しました",
+      "error": "エラーが発生しました",
+      "userCreatedSuccess": "ユーザーが正常に作成されました",
+      "userDeletedSuccess": "ユーザーが正常に削除されました",
+      "userUpdatedSuccess": "ユーザーが正常に更新されました"
+    },
+    "updateUser": "ユーザー更新",
+    "updateUserDescription": "ユーザー情報と権限を更新します。",
+    "usersWithinOrganization": "組織内のユーザー"
+  }
+}

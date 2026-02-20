@@ -1,0 +1,1298 @@
+{
+  "account": {
+    "description": "계정 및 보안 설정을 관리합니다",
+    "phone": {
+      "add": "전화번호 추가",
+      "addAnother": "다른 번호 추가",
+      "confirmRemove": "전화번호를 삭제하시겠습니까?",
+      "current": "현재 전화번호",
+      "description": "알림 및 이중 인증을 위한 전화번호 관리",
+      "enterOtp": "인증 코드 입력",
+      "errorInvalidFormat": "유효한 전화번호를 입력하세요",
+      "errorInvalidOtp": "유효한 6자리 인증 코드를 입력하세요",
+      "errorRemove": "전화번호 삭제에 실패했습니다",
+      "errorSendOtp": "인증 코드 발송에 실패했습니다",
+      "errorUpdate": "전화번호 업데이트에 실패했습니다",
+      "errorVerify": "전화번호 인증에 실패했습니다",
+      "format": "국가 코드를 포함하여 전화번호를 입력하세요 (예: +821012345678)",
+      "otpSent": "휴대폰으로 인증 코드가 발송되었습니다",
+      "otpSentTo": "{phone}로 코드가 발송되었습니다",
+      "remove": "삭제",
+      "removeSuccess": "전화번호가 성공적으로 삭제되었습니다",
+      "sendVerification": "인증 코드 발송",
+      "title": "전화번호",
+      "unverified": "미인증",
+      "update": "전화번호 업데이트",
+      "verificationComplete": "전화번호 인증이 완료되었습니다!",
+      "verificationSuccess": "전화번호 인증이 완료되었습니다",
+      "verified": "인증됨",
+      "verify": "인증"
+    },
+    "profile": {
+      "description": "계정 상세 정보",
+      "email": "이메일",
+      "name": "이름",
+      "phone": "전화번호",
+      "role": "역할",
+      "tenant": "테넌트",
+      "timezone": "시간대",
+      "title": "프로필 정보"
+    },
+    "tabs": {
+      "profile": "프로필",
+      "security": "보안",
+      "sessions": "세션"
+    },
+    "title": "계정 설정"
+  },
+  "admin": {
+    "acrossAllTenants": "모든 테넌트에서",
+    "active": "활성",
+    "activeOrganizations": "활성 조직",
+    "activity": {
+      "buttons": {
+        "hideStats": "통계 숨기기",
+        "refresh": "새로고침",
+        "showStats": "통계 표시"
+      },
+      "description": "시스템 활동 및 감사 이벤트 보기",
+      "details": {
+        "action": "동작",
+        "description": "설명",
+        "errorMessage": "오류 메시지",
+        "ipAddress": "IP 주소",
+        "metadata": "메타데이터",
+        "noDescription": "설명 없음",
+        "resource": "리소스",
+        "resourceId": "리소스 ID",
+        "status": "상태",
+        "system": "시스템",
+        "time": "시간",
+        "title": "활동 상세",
+        "user": "사용자",
+        "userAgent": "사용자 에이전트"
+      },
+      "filters": {
+        "action": "동작",
+        "actions": {
+          "create": "생성",
+          "delete": "삭제",
+          "execute": "실행",
+          "login": "로그인",
+          "logout": "로그아웃",
+          "test": "테스트",
+          "update": "업데이트",
+          "view": "조회"
+        },
+        "allActions": "모든 동작",
+        "allResources": "모든 리소스",
+        "allStatuses": "모든 상태",
+        "clearFilters": "필터 지우기",
+        "resource": "리소스",
+        "resources": {
+          "auth": "인증",
+          "emailSettings": "이메일 설정",
+          "report": "리포트",
+          "samlConfig": "SAML 설정",
+          "tenant": "테넌트",
+          "user": "사용자"
+        },
+        "search": "검색",
+        "searchPlaceholder": "설명 검색...",
+        "status": "상태",
+        "title": "필터"
+      },
+      "loading": "활동 로그 로딩 중...",
+      "stats": {
+        "lastFailures": "최근 10개 실패",
+        "mostActiveUser": "가장 활동적인 사용자",
+        "recentFailures": "최근 실패",
+        "successRate": "성공률",
+        "times": "{count}회",
+        "totalActivities": "총 활동 {count}건",
+        "totalActivity": "전체 활동",
+        "uniqueUsers": "고유 사용자: {count}명"
+      },
+      "status": {
+        "failed": "실패",
+        "success": "성공"
+      },
+      "table": {
+        "action": "동작",
+        "actions": "작업",
+        "description": "설명",
+        "ipAddress": "IP 주소",
+        "next": "다음",
+        "noDescription": "설명 없음",
+        "pageOf": "페이지 {current} / {total}",
+        "previous": "이전",
+        "resource": "리소스",
+        "showingEntries": "{start}부터 {end}까지 (전체 {total}개)",
+        "status": "상태",
+        "system": "시스템",
+        "time": "시간",
+        "title": "활동 로그",
+        "user": "사용자"
+      },
+      "title": "활동 로그"
+    },
+    "commonTasks": "일반적인 관리 작업",
+    "console": "관리자 콘솔",
+    "currentTenant": "현재 테넌트",
+    "currentlyLoggedIn": "현재 로그인됨",
+    "error": "오류",
+    "inYourTenant": "테넌트 내에서",
+    "inactive": "비활성",
+    "info": "정보",
+    "latestSystemEvents": "최신 시스템 이벤트",
+    "manageAllUsers": "모든 사용자 관리",
+    "manageTenantUsers": "테넌트 사용자 관리",
+    "manageTenants": "테넌트 관리",
+    "manageTenantsDescription": "조직 추가, 수정 또는 제거",
+    "manageUsers": "사용자 관리",
+    "metrics": {
+      "activeSessions": "활성 세션",
+      "reports": "리포트",
+      "totalTenants": "전체 테넌트",
+      "totalUsers": "전체 사용자"
+    },
+    "navigation": {
+      "activityLog": "활동 로그",
+      "dashboard": "대시보드",
+      "groups": {
+        "configuration": "구성",
+        "organization": "조직",
+        "overview": "개요",
+        "reports": "리포트 및 로그",
+        "security": "보안"
+      },
+      "permissions": "권한",
+      "scheduledReports": "예약된 리포트",
+      "sessions": "세션",
+      "settings": "설정",
+      "system": {
+        "debug": "시스템 디버그",
+        "email": "시스템 이메일",
+        "notifications": "시스템 알림",
+        "security": "시스템 보안",
+        "title": "시스템 설정"
+      },
+      "tenants": "테넌트",
+      "users": "사용자"
+    },
+    "noDescription": "설명 없음",
+    "noRecentActivity": "최근 활동 없음",
+    "permissions": {
+      "actions": "작업",
+      "add": "추가",
+      "addPermission": "권한 추가",
+      "adminOnly": "관리자만",
+      "allPermissions": "모든 권한",
+      "alreadyGranted": "이미 부여됨",
+      "availablePermissions": "사용 가능한 권한",
+      "availablePermissionsDescription": "사용자에게 부여할 수 있는 권한입니다",
+      "description": "테넌트 내 사용자의 추가 권한 관리",
+      "failedToAddPermission": "권한 추가에 실패했습니다",
+      "failedToRemovePermission": "권한 제거에 실패했습니다",
+      "grantPermission": "권한 부여",
+      "grantPermissionsTo": "{email}에게 추가 권한 부여",
+      "granting": "부여 중...",
+      "noPermissions": "권한 없음",
+      "noUsersFound": "사용자를 찾을 수 없습니다",
+      "permissionAddedSuccess": "권한이 성공적으로 추가되었습니다",
+      "permissionRemovedSuccess": "권한이 성공적으로 제거되었습니다",
+      "permissions": "권한",
+      "role": "역할",
+      "searchUsersPlaceholder": "사용자 검색...",
+      "selectPermission": "권한 선택",
+      "title": "사용자 권한",
+      "user": "사용자",
+      "users": "사용자",
+      "usersDescription": "사용자에게 권한을 부여하거나 취소합니다. 시스템 관리자는 기본적으로 모든 권한을 가집니다."
+    },
+    "quickActions": "빠른 작업",
+    "recentActivity": "최근 활동",
+    "reports": {
+      "createReport": "리포트 생성",
+      "createScheduledReport": "예약된 리포트 생성",
+      "deleteConfirm": {
+        "message": "정말로 이 리포트를 삭제하시겠습니까? 이 작업은 취소할 수 없습니다.",
+        "title": "리포트 삭제"
+      },
+      "description": "자동화된 리포트 생성 및 관리",
+      "editReport": "리포트 편집",
+      "error": {
+        "emailSettingsWarning": "이메일 설정 경고",
+        "emailSettingsWarningMessage": "이메일 설정을 확인할 수 없습니다. 리포트는 생성되지만 SMTP가 올바르게 구성되지 않았다면 이메일 알림이 작동하지 않을 수 있습니다.",
+        "endDateAfterStart": "종료 날짜는 시작 날짜 이후여야 합니다",
+        "enterCronExpression": "사용자 정의 빈도에 대해 유효한 cron 표현식을 입력하세요",
+        "executionFailed": "실행 실패",
+        "failedToDeleteReport": "리포트 삭제에 실패했습니다",
+        "failedToExecuteReport": "리포트 실행에 실패했습니다",
+        "failedToSaveReport": "리포트 저장에 실패했습니다",
+        "failedToUpdateReport": "리포트 업데이트에 실패했습니다",
+        "invalidDateRange": "잘못된 날짜 범위",
+        "missingCronExpression": "Cron 표현식 누락",
+        "selectBothDates": "사용자 정의 범위에 대해 시작 날짜와 종료 날짜를 모두 선택하세요",
+        "smtpNotConfigured": "SMTP 구성되지 않음",
+        "smtpNotConfiguredMessage": "이메일 알림이 구성되었지만 SMTP 설정을 사용할 수 없습니다. 리포트는 생성되지만 이메일 알림이 작동하지 않을 수 있습니다. 시스템 이메일 설정에서 SMTP 설정을 구성하세요."
+      },
+      "form": {
+        "cancel": "취소",
+        "createReport": "리포트 생성",
+        "customFrequency": "사용자 정의 빈도 (Cron 표현식)",
+        "dayOfMonth": "날짜",
+        "dayOfWeek": "요일",
+        "days": {
+          "friday": "금요일",
+          "monday": "월요일",
+          "saturday": "토요일",
+          "sunday": "일요일",
+          "thursday": "목요일",
+          "tuesday": "화요일",
+          "wednesday": "수요일"
+        },
+        "description": "설명",
+        "endDate": "종료 날짜",
+        "frequency": {
+          "custom": "사용자 정의",
+          "daily": "매일",
+          "monthly": "매월",
+          "weekly": "매주"
+        },
+        "frequencyLabel": "빈도",
+        "notifications": {
+          "addEmail": "이메일 추가",
+          "addSlack": "Slack 추가",
+          "addTelegram": "텔레그램 추가",
+          "emailAddress": "이메일 주소",
+          "slackWebhookHelp": "Slack의 인커밍 웹훅 앱에서 웹훅 URL을 받으세요",
+          "slackWebhookUrl": "Slack 웹훅 URL",
+          "telegramBotToken": "텔레그램 봇 토큰",
+          "telegramBotTokenHelp": "@BotFather로 봇을 만들고 토큰을 받으세요",
+          "telegramChatId": "텔레그램 채팅 ID",
+          "telegramChatIdHelp": "@RawDataBot을 사용해서 채팅 ID를 받으세요"
+        },
+        "notificationsLabel": "알림",
+        "ordinals": {
+          "first": "1일",
+          "nth": "{day}일",
+          "second": "2일",
+          "third": "3일"
+        },
+        "reportName": "리포트 이름",
+        "reportType": {
+          "costForecast": "비용 예측",
+          "costSummary": "비용 요약",
+          "serviceBreakdown": "서비스별 분석"
+        },
+        "reportTypeLabel": "보고서 유형",
+        "startDate": "시작 날짜",
+        "time": "시간",
+        "timeRange": {
+          "customRange": "사용자 정의 범위",
+          "last12Months": "최근 12개월",
+          "last14Days": "최근 14일",
+          "last30Days": "최근 30일",
+          "last60Days": "최근 60일",
+          "last6Months": "최근 6개월",
+          "last7Days": "최근 7일",
+          "last90Days": "최근 90일",
+          "lastMonth": "지난 달",
+          "lastQuarter": "지난 분기",
+          "lastWeek": "지난 주",
+          "lastYear": "작년",
+          "thisMonth": "이번 달",
+          "thisQuarter": "이번 분기",
+          "thisWeek": "이번 주",
+          "thisYear": "올해",
+          "today": "오늘",
+          "yesterday": "어제"
+        },
+        "timeRangeLabel": "기간",
+        "updateReport": "리포트 업데이트",
+        "waiting": "대기 중..."
+      },
+      "loading": "예약된 리포트를 로딩 중...",
+      "success": {
+        "reportCreated": "리포트가 성공적으로 생성되었습니다",
+        "reportDeleted": "리포트가 성공적으로 삭제되었습니다",
+        "reportExecutionStarted": "리포트 실행이 시작되었습니다. 완료되면 알림을 받게 됩니다.",
+        "reportStatusUpdated": "리포트 상태가 성공적으로 업데이트되었습니다",
+        "reportUpdated": "리포트가 성공적으로 업데이트되었습니다",
+        "title": "성공"
+      },
+      "table": {
+        "actions": "작업",
+        "active": "활성",
+        "frequency": "빈도",
+        "inactive": "비활성",
+        "lastRun": "마지막 실행",
+        "name": "이름",
+        "never": "없음",
+        "nextRun": "다음 실행",
+        "none": "없음",
+        "notifications": "알림",
+        "status": "상태",
+        "type": "유형"
+      },
+      "title": "예약된 리포트"
+    },
+    "save": "설정 저장",
+    "sessions": {
+      "accessDenied": "액세스 거부",
+      "accessDeniedDescription": "관리자만 사용자 세션을 관리할 수 있습니다.",
+      "actions": "작업",
+      "active": "활성",
+      "activeOnly": "활성만",
+      "allSessions": "모든 세션",
+      "allUsers": "모든 사용자",
+      "cardDescription": "시스템의 모든 활성 사용자 세션을 관리합니다.",
+      "cardTitle": "세션 관리",
+      "chromeBrowser": "Chrome 브라우저",
+      "descriptionAdmin": "테넌트 내 모든 사용자의 활성 세션을 관리합니다.",
+      "descriptionSystemAdmin": "시스템 전체의 모든 활성 사용자 세션을 관리합니다.",
+      "device": "장치",
+      "expires": "만료",
+      "filterByStatus": "상태별 필터",
+      "filterByUser": "사용자별 필터",
+      "firefoxBrowser": "Firefox 브라우저",
+      "iPad": "iPad",
+      "iPhone": "iPhone",
+      "inactiveOnly": "비활성만",
+      "ipAddress": "IP 주소",
+      "lastActive": "마지막 활동",
+      "loading": "세션 로딩 중...",
+      "mobileDevice": "모바일 장치",
+      "noName": "이름 없음",
+      "noSessions": "활성 세션이 없습니다",
+      "revokeAll": "모두 취소",
+      "revokeAllSessions": "모든 세션 취소",
+      "revokeAllSessionsDescription": "모든 활성 세션을 취소하시겠습니까? 모든 사용자가 다시 로그인해야 합니다.",
+      "revokeAllSessionsTitle": "모든 세션 취소",
+      "revokeSession": "세션 취소",
+      "revokeSessionDescription": "이 세션을 취소하시겠습니까? 사용자가 다시 로그인해야 합니다.",
+      "revokeSessionTitle": "세션 취소",
+      "revoked": "취소됨",
+      "safariBrowser": "Safari 브라우저",
+      "searchPlaceholder": "사용자 검색...",
+      "status": "상태",
+      "title": "사용자 세션",
+      "unknown": "알 수 없음",
+      "unknownDevice": "알 수 없는 장치",
+      "webBrowser": "웹 브라우저"
+    },
+    "settings": {
+      "description": "{scope} 설정 및 환경설정 관리",
+      "sections": {
+        "authSecurity": {
+          "description": "인증 방법 및 보안 설정 관리",
+          "items": {
+            "passwordPolicy": {
+              "description": "비밀번호 요구사항 및 만료 규칙 설정",
+              "name": "비밀번호 정책"
+            },
+            "samlSSO": {
+              "description": "ID 공급자를 통한 싱글 사인온 구성",
+              "name": "SAML SSO 구성"
+            }
+          },
+          "title": "인증 및 보안"
+        },
+        "integrations": {
+          "description": "외부 서비스 통합 구성",
+          "items": {
+            "emailConfig": {
+              "description": "이메일 알림을 위한 SMTP 설정 구성",
+              "name": "이메일 구성"
+            },
+            "webhookNotifications": {
+              "description": "비용 알림을 위한 웹훅 엔드포인트 설정",
+              "name": "웹훅 알림"
+            }
+          },
+          "title": "통합"
+        },
+        "organization": {
+          "description": "조직 설정 관리",
+          "items": {
+            "tenantInfo": {
+              "description": "조직 이름, 도메인 및 연락처 정보 업데이트",
+              "name": "테넌트 정보"
+            },
+            "userManagement": {
+              "description": "사용자, 역할 및 권한 관리",
+              "name": "사용자 관리"
+            }
+          },
+          "title": "조직"
+        }
+      },
+      "system": "시스템",
+      "tenant": "테넌트",
+      "title": "설정"
+    },
+    "success": "성공",
+    "switchTenant": "테넌트 전환",
+    "system": {
+      "debug": {
+        "accessDenied": {
+          "description": "시스템 관리자만 이 페이지에 접근할 수 있습니다.",
+          "title": "접근 거부"
+        },
+        "config": {
+          "description": "모든 환경 변수 (총 {total}개, {shown}개 표시)",
+          "errors": {
+            "adjustFilters": "필터를 조정하거나 데이터를 새로고침해보세요.",
+            "noConfigurations": "구성을 찾을 수 없습니다"
+          },
+          "filters": {
+            "allCategories": "모든 카테고리",
+            "category": "카테고리",
+            "clearFilters": "필터 지우기",
+            "search": "검색",
+            "searchPlaceholder": "키 또는 설명 검색...",
+            "showSensitive": "민감한 변수 표시"
+          },
+          "table": {
+            "configurationKey": "구성 키",
+            "description": "설명",
+            "sensitive": "민감함",
+            "value": "값"
+          },
+          "title": "시스템 구성",
+          "variableCount": "({count}개 변수)"
+        },
+        "database": {
+          "cards": {
+            "activeConnections": "활성 연결",
+            "connectionStatus": "연결 상태",
+            "databaseSize": "데이터베이스 크기",
+            "utilization": "% 사용률"
+          },
+          "description": "데이터베이스 상태 및 성능 모니터링",
+          "errors": {
+            "noStatus": "데이터베이스 상태 정보 없음",
+            "retrieveFailed": "데이터베이스 정보를 가져오는데 실패했습니다."
+          },
+          "tables": {
+            "rowCount": "행 수",
+            "size": "크기",
+            "tableName": "테이블 이름",
+            "title": "데이터베이스 테이블"
+          },
+          "title": "데이터베이스 상태"
+        },
+        "description": "시스템 구성 요소 디버그 및 모니터링",
+        "jobLogs": {
+          "description": "작업 {jobId}의 상세 실행 기록 및 로그",
+          "errors": {
+            "noLogs": "사용 가능한 로그가 없습니다"
+          },
+          "executionHistory": {
+            "table": {
+              "completed": "완료됨",
+              "duration": "기간",
+              "instance": "인스턴스",
+              "started": "시작됨",
+              "status": "상태"
+            },
+            "title": "실행 기록"
+          },
+          "jobDetails": {
+            "created": "생성됨",
+            "error": "오류",
+            "payload": "페이로드",
+            "priority": "우선순위",
+            "scheduledFor": "예약됨",
+            "status": "상태",
+            "tenant": "테넌트",
+            "title": "작업 상세정보",
+            "type": "유형"
+          },
+          "title": "작업 실행 로그"
+        },
+        "messages": {
+          "jobCancelFailed": "작업 취소에 실패했습니다",
+          "jobCancelledSuccess": "작업이 성공적으로 취소되었습니다",
+          "jobPauseFailed": "작업 일시 중지에 실패했습니다",
+          "jobPausedSuccess": "작업이 성공적으로 일시 중지되었습니다",
+          "jobResumeFailed": "작업 재개에 실패했습니다",
+          "jobResumedSuccess": "작업이 성공적으로 재개되었습니다",
+          "jobTriggerFailed": "작업 트리거에 실패했습니다",
+          "jobTriggeredSuccess": "작업이 성공적으로 트리거되었습니다",
+          "schedulerStartFailed": "스케줄러 시작에 실패했습니다",
+          "schedulerStartedSuccess": "스케줄러가 성공적으로 시작되었습니다",
+          "schedulerStopFailed": "스케줄러 중지에 실패했습니다",
+          "schedulerStoppedSuccess": "스케줄러가 성공적으로 중지되었습니다"
+        },
+        "scheduler": {
+          "actions": {
+            "start": "스케줄러 시작",
+            "stop": "스케줄러 중지"
+          },
+          "autoRefresh": "자동 새로고침",
+          "cards": {
+            "activeTasks": "활성 작업",
+            "jobQueue": "작업 대기열",
+            "jobStats": {
+              "failed": "{count}개 실패",
+              "pending": "{count}개 대기 중",
+              "running": "{count}개 실행 중"
+            },
+            "schedulerStatus": "스케줄러 상태",
+            "successRate": "성공률",
+            "tasksSummary": "{active}개 활성, {paused}개 일시 중지"
+          },
+          "errors": {
+            "loadFailed": "스케줄러 데이터 로드에 실패했습니다",
+            "tryAgain": "나중에 다시 시도해주세요"
+          },
+          "jobTypeDistribution": {
+            "title": "작업 유형 분포"
+          },
+          "recentJobs": {
+            "description": "대기열의 작업 및 최근 실행된 작업",
+            "table": {
+              "actions": "작업",
+              "created": "생성됨",
+              "priority": "우선순위",
+              "scheduledFor": "예약됨",
+              "status": "상태",
+              "tenant": "테넌트",
+              "type": "유형"
+            },
+            "title": "최근 작업"
+          },
+          "scheduledTasks": {
+            "description": "크론 작업 및 예약된 보고서",
+            "table": {
+              "actions": "작업",
+              "lastRun": "마지막 실행",
+              "never": "없음",
+              "nextRun": "다음 실행",
+              "schedule": "일정",
+              "status": "상태",
+              "taskName": "작업 이름",
+              "type": "유형"
+            },
+            "title": "예약된 작업"
+          },
+          "status": {
+            "description": "실시간 스케줄러 모니터링",
+            "notInitialized": "스케줄러가 초기화되지 않았습니다",
+            "running": "실행 중",
+            "stopped": "중지됨",
+            "title": "스케줄러 상태",
+            "uptime": "가동 시간:"
+          }
+        },
+        "system": {
+          "cards": {
+            "connectionStatus": "연결 상태",
+            "cpuUsage": "CPU 사용량",
+            "currentLoad": "현재 부하",
+            "diskUsage": "디스크 사용량",
+            "memoryUsage": "메모리 사용량",
+            "networkStatus": "네트워크 상태",
+            "uptime": "가동 시간"
+          },
+          "description": "시스템 상태 및 성능 모니터링",
+          "errors": {
+            "noStatus": "시스템 상태 정보 없음",
+            "retrieveFailed": "시스템 정보를 가져오는데 실패했습니다."
+          },
+          "title": "시스템 상태"
+        },
+        "tabs": {
+          "config": "구성",
+          "database": "DB 상태",
+          "scheduler": "스케줄러 디버그",
+          "system": "시스템 상태"
+        },
+        "title": "시스템 디버그"
+      },
+      "email": {
+        "buttons": {
+          "saveSettings": "설정 저장",
+          "saving": "저장 중...",
+          "sendTestEmail": "테스트 이메일 전송",
+          "sending": "전송 중..."
+        },
+        "description": "전체 시스템의 이메일 설정 구성",
+        "form": {
+          "enterPassword": "비밀번호 입력",
+          "fromEmail": "발신 이메일",
+          "fromEmailPlaceholder": "noreply@example.com",
+          "fromName": "발신자 이름",
+          "fromNamePlaceholder": "OpsNow Platform",
+          "hide": "숨기기",
+          "leaveBlankToKeepCurrent": "현재 값을 유지하려면 비워두세요",
+          "show": "표시",
+          "smtpHost": "SMTP 호스트",
+          "smtpHostPlaceholder": "smtp.example.com",
+          "smtpPassword": "SMTP 비밀번호",
+          "smtpPort": "SMTP 포트",
+          "smtpUsername": "SMTP 사용자명",
+          "smtpUsernamePlaceholder": "username@example.com",
+          "useSslTls": "SSL/TLS 사용 (일반적으로 포트 465에서 사용)"
+        },
+        "loading": "이메일 설정을 로딩 중...",
+        "security": {
+          "notes": {
+            "appSpecificPasswords": "Gmail 또는 2FA가 설정된 다른 제공업체의 경우 앱별 비밀번호를 사용하세요",
+            "encrypted": "SMTP 자격 증명은 암호화되어 데이터베이스에 안전하게 저장됩니다",
+            "productionService": "프로덕션 환경에서는 SendGrid 또는 Amazon SES와 같은 전용 이메일 서비스 사용을 고려하세요",
+            "testConfiguration": "이메일 알림을 활성화하기 전에 설정을 테스트하세요"
+          },
+          "title": "이메일 보안 참고사항"
+        },
+        "settings": {
+          "description": "시스템 이메일 및 알림 전송을 위한 SMTP 설정 구성",
+          "enableEmail": "이메일 기능 활성화",
+          "title": "이메일 설정"
+        },
+        "status": {
+          "disabled": "비활성화됨",
+          "enabled": "활성화됨"
+        },
+        "testEmail": {
+          "placeholder": "test@example.com",
+          "title": "이메일 설정 테스트"
+        },
+        "title": "시스템 이메일 설정",
+        "toast": {
+          "testEmailError": "테스트 이메일 전송에 실패했습니다",
+          "testEmailSuccess": "테스트 이메일이 성공적으로 전송되었습니다",
+          "updateError": "이메일 설정 업데이트에 실패했습니다",
+          "updateSuccess": "이메일 설정이 성공적으로 업데이트되었습니다"
+        },
+        "validation": {
+          "requiredFields": "모든 필수 필드를 입력해주세요",
+          "testEmailRequired": "테스트 이메일 주소를 입력해주세요"
+        }
+      },
+      "notifications": {
+        "buttons": {
+          "saveSettings": "설정 저장",
+          "saving": "저장 중..."
+        },
+        "common": {
+          "hide": "숨기기",
+          "show": "표시"
+        },
+        "description": "전체 시스템의 알림 채널 구성",
+        "email": {
+          "enable": "이메일 알림 활성화",
+          "requiresConfiguration": "먼저 이메일 설정이 필요합니다",
+          "title": "이메일 알림"
+        },
+        "guide": {
+          "slack": {
+            "step1": "api.slack.com에서 Slack 앱 생성",
+            "step2": "Incoming Webhooks 활성화",
+            "step3": "워크스페이스에 웹훅 추가",
+            "step4": "웹훅 URL을 복사하여 여기에 붙여넣기",
+            "title": "Slack 웹훅"
+          },
+          "telegram": {
+            "step1": "Telegram에서 @BotFather에게 메시지 보내기",
+            "step2": "/newbot으로 새 봇 생성",
+            "step3": "봇 토큰을 복사하여 여기에 붙여넣기",
+            "step4": "사용자는 알림을 받으려면 봇과 채팅을 시작해야 합니다",
+            "title": "Telegram 봇"
+          },
+          "title": "통합 설정 가이드"
+        },
+        "loading": "알림 설정을 로딩 중...",
+        "messages": {
+          "updateError": "알림 설정 업데이트에 실패했습니다",
+          "updateSuccess": "알림 설정이 성공적으로 업데이트되었습니다"
+        },
+        "settings": {
+          "description": "보고서 및 알림을 위한 시스템 알림 전송 방법 구성",
+          "enableSystemNotifications": "시스템 알림 활성화",
+          "title": "알림 설정"
+        },
+        "slack": {
+          "configuredPlaceholder": "***설정됨*** (업데이트하려면 새 URL 입력)",
+          "enable": "Slack 알림 활성화",
+          "title": "Slack 통합",
+          "webhookPlaceholder": "https://hooks.slack.com/services/...",
+          "webhookUrl": "Slack 웹훅 URL"
+        },
+        "status": {
+          "disabled": "비활성화됨",
+          "enabled": "활성화됨"
+        },
+        "telegram": {
+          "botToken": "Telegram 봇 토큰",
+          "configuredPlaceholder": "***설정됨*** (업데이트하려면 새 토큰 입력)",
+          "enable": "Telegram 알림 활성화",
+          "title": "Telegram 통합",
+          "tokenPlaceholder": "123456789:ABCdefGHIjklMNOpqrsTUVwxyz..."
+        },
+        "title": "시스템 알림 설정",
+        "validation": {
+          "slackWebhookRequired": "Slack이 활성화되면 Slack 웹훅 URL이 필요합니다",
+          "telegramTokenRequired": "Telegram이 활성화되면 Telegram 봇 토큰이 필요합니다"
+        }
+      },
+      "security": {
+        "buttons": {
+          "save": "보안 설정 저장",
+          "saving": "저장 중..."
+        },
+        "description": "시스템의 보안 정책 및 기본값 구성",
+        "generalSettings": {
+          "defaultTimezone": {
+            "description": "신규 사용자 및 시스템 프로세스의 기본 시간대",
+            "label": "기본 시간대"
+          },
+          "description": "시스템 전체 기본값 및 지역 설정",
+          "title": "일반 설정"
+        },
+        "loading": "보안 설정을 로딩 중...",
+        "passwordPolicy": {
+          "description": "모든 사용자의 비밀번호 요구사항 구성",
+          "minLength": {
+            "label": "최소 비밀번호 길이"
+          },
+          "requirements": {
+            "label": "비밀번호 요구사항",
+            "lowercase": "소문자 필수 (a-z)",
+            "numbers": "숫자 필수 (0-9)",
+            "symbols": "특수문자 필수 (!@#$%^&*)",
+            "uppercase": "대문자 필수 (A-Z)"
+          },
+          "title": "비밀번호 정책"
+        },
+        "sessionManagement": {
+          "description": "사용자 세션 정책 구성",
+          "maxLoginAttempts": {
+            "description": "계정 잠금 전 실패한 로그인 시도 횟수",
+            "label": "최대 로그인 시도 횟수"
+          },
+          "sessionTimeout": {
+            "description": "사용자 세션이 유효한 기간 (최소 5분)",
+            "label": "세션 타임아웃 (초)"
+          },
+          "title": "세션 관리"
+        },
+        "sessionTimeout": {
+          "hoursMinutes": "{hours, plural, =1 {#시간} other {#시간}}{minutes, plural, =0 {} other { #분}}",
+          "minutes": "{minutes, plural, =1 {#분} other {#분}}"
+        },
+        "title": "시스템 보안 설정",
+        "toast": {
+          "updateError": "보안 설정 업데이트에 실패했습니다",
+          "updateSuccess": "보안 설정이 성공적으로 업데이트되었습니다"
+        },
+        "totp": {
+          "accessDenied": "여기에서는 관리자만 2단계 인증을 관리할 수 있습니다.",
+          "apiError": {
+            "codeLabel": "오류 코드:",
+            "messageLabel": "오류 메시지:",
+            "unknownCode": "UNKNOWN_ERROR",
+            "validationCode": "VALIDATION_ERROR"
+          },
+          "buttons": {
+            "confirm": "확인 후 활성화",
+            "disable": "2단계 인증 비활성화",
+            "regenerateRecoveryCodes": "복구 코드 재생성",
+            "startEnrollment": "등록 시작"
+          },
+          "confirm": {
+            "label": "인증 앱 코드",
+            "placeholder": "6자리 코드를 입력하세요"
+          },
+          "description": "권한이 높은 기능 접근을 위해 TOTP 기반 2단계 인증을 등록하고 관리합니다.",
+          "disable": {
+            "codeLabel": "TOTP 코드",
+            "codePlaceholder": "TOTP 코드를 입력하세요",
+            "description": "현재 인증 앱 코드 또는 복구 코드로 TOTP를 비활성화할 수 있습니다.",
+            "recoveryCodeLabel": "복구 코드",
+            "recoveryCodePlaceholder": "복구 코드를 입력하세요",
+            "title": "비활성화"
+          },
+          "enroll": {
+            "description": "시크릿을 생성해 인증 앱에 등록한 뒤 첫 코드를 입력해 완료하세요.",
+            "otpauthUri": "OTPAuth URI",
+            "secret": "공유 시크릿",
+            "title": "등록"
+          },
+          "loading": "보안 설정을 로딩 중...",
+          "messages": {
+            "errorTitle": "요청에 실패했습니다",
+            "successTitle": "요청이 완료되었습니다"
+          },
+          "recoveryCodes": {
+            "description": "복구 코드를 안전한 곳에 보관하세요. 각 코드는 한 번만 사용할 수 있습니다.",
+            "shownOnceWarning": "복구 코드는 한 번만 표시됩니다. 지금 안전한 위치에 저장하세요.",
+            "title": "복구 코드"
+          },
+          "status": {
+            "disabled": "2단계 인증이 비활성화됨",
+            "disabledDescription": "권한 API 접근 전에 먼저 등록해야 합니다.",
+            "enabled": "2단계 인증이 활성화됨",
+            "enabledDescription": "권한 API 접근이 TOTP로 보호됩니다.",
+            "title": "상태"
+          },
+          "title": "2단계 인증 (TOTP)",
+          "toast": {
+            "confirmed": "2단계 인증이 활성화되었습니다",
+            "disabled": "2단계 인증이 비활성화되었습니다",
+            "enrollStarted": "TOTP 등록을 시작했습니다",
+            "recoveryCodesRegenerated": "복구 코드가 재생성되었습니다"
+          },
+          "validation": {
+            "confirmCodeRequired": "먼저 인증 코드를 입력하세요",
+            "disableCredentialRequired": "TOTP 코드 또는 복구 코드 중 하나를 입력하세요"
+          }
+        }
+      }
+    },
+    "systemAdmin": "시스템 관리자",
+    "tenantAdmin": "테넌트 관리자",
+    "tenants": {
+      "accessDenied": "액세스 거부",
+      "accessDeniedMessage": "시스템 관리자만 테넌트를 관리할 수 있습니다.",
+      "addTenant": "테넌트 추가",
+      "addTenantDescription": "액세스 권한이 있는 새 테넌트 조직을 추가합니다.",
+      "createNewTenant": "새 테넌트 만들기",
+      "deleteConfirmation": "정말로 이 테넌트를 삭제하시겠습니까? 이 작업은 취소할 수 없습니다.",
+      "deleteTenant": "테넌트 삭제",
+      "description": "조직 및 구성 관리",
+      "editTenant": "테넌트 편집",
+      "failedToDeleteTenant": "테넌트 삭제 실패",
+      "fields": {
+        "domain": "도메인",
+        "name": "이름"
+      },
+      "loadingTenants": "테넌트 로딩 중...",
+      "tenantCreatedSuccess": "테넌트가 성공적으로 생성되었습니다",
+      "tenantDeletedSuccess": "테넌트가 성공적으로 삭제되었습니다",
+      "tenantUpdatedSuccess": "테넌트가 성공적으로 업데이트되었습니다",
+      "title": "테넌트 관리",
+      "updateTenantDescription": "테넌트 정보 및 구성을 업데이트합니다."
+    },
+    "title": "관리자 대시보드",
+    "validation": {
+      "error": "유효성 검사 오류"
+    },
+    "viewAllActivity": "모든 활동 보기",
+    "welcome": "관리자 콘솔에 오신 것을 환영합니다"
+  },
+  "auth": {
+    "accountLocked": "여러 번의 실패로 인해 계정이 잠겼습니다",
+    "authenticationFailed": "인증에 실패했습니다. 자격 증명을 확인하세요.",
+    "email": "이메일",
+    "invalidCredentials": "이메일 또는 비밀번호가 올바르지 않습니다",
+    "loggingOut": "로그아웃 중...",
+    "loginWithSSO": "SSO로 로그인",
+    "logout": "로그아웃",
+    "organizationDomain": "조직 도메인",
+    "password": "비밀번호",
+    "sessionExpired": "세션이 만료되었습니다. 다시 로그인하세요.",
+    "signIn": "OpsNow Platform 로그인",
+    "signInButton": "로그인",
+    "signInDescription": "계정에 접속하려면 자격 증명을 입력하세요",
+    "signInWithSSO": "SSO로 로그인",
+    "ssoDescription": "SSO로 계속하려면 조직의 도메인을 입력하세요",
+    "ssoNotConfigured": "이 도메인에 대한 SSO가 구성되지 않았습니다"
+  },
+  "common": {
+    "actions": "작업",
+    "active": "활성",
+    "all": "전체",
+    "back": "뒤로",
+    "cancel": "취소",
+    "close": "닫기",
+    "comingSoon": "곧 출시",
+    "configure": "설정",
+    "confirmPassword": "비밀번호 확인",
+    "copy": "복사",
+    "created": "생성일",
+    "delete": "삭제",
+    "description": "설명",
+    "disabled": "비활성화",
+    "edit": "수정",
+    "email": "이메일",
+    "enabled": "활성화",
+    "error": "오류",
+    "export": "내보내기",
+    "filter": "필터",
+    "inactive": "비활성",
+    "loading": "로딩 중...",
+    "name": "이름",
+    "next": "다음",
+    "no": "아니오",
+    "notAvailable": "해당 없음",
+    "notSet": "설정되지 않음",
+    "ok": "확인",
+    "optional": "선택",
+    "password": "비밀번호",
+    "previous": "이전",
+    "refresh": "새로고침",
+    "required": "필수",
+    "save": "저장",
+    "search": "검색",
+    "status": "상태",
+    "tenantDefault": "테넌트 기본값",
+    "timeRange": {
+      "12h": "지난 12시간",
+      "1h": "지난 1시간",
+      "24h": "지난 24시간",
+      "3d": "지난 3일",
+      "3h": "지난 3시간",
+      "6h": "지난 6시간",
+      "7d": "지난 7일"
+    },
+    "updated": "수정일",
+    "yes": "예"
+  },
+  "costTable": {
+    "cost": "비용",
+    "percentage": "비율",
+    "service": "서비스",
+    "total": "합계"
+  },
+  "credentials": {
+    "adminCanConfigure": " 관리자로서 이러한 설정을 구성할 수 있습니다.",
+    "askAdministrator": "{service} 설정을 구성하려면 관리자에게 문의하세요.",
+    "configurationMissing": "구성 누락",
+    "configurationRequired": "구성 필요",
+    "configure": "구성",
+    "contactAdministrator": " 필요한 자격 증명을 설정하려면 관리자에게 문의하세요.",
+    "notConfigured": "자격 증명이 조직에 대해 구성되지 않았습니다.",
+    "whatYouNeed": "필요한 항목:"
+  },
+  "dashboard": {
+    "activeServices": "활성 서비스",
+    "costPerDay": "일일 비용",
+    "costTrend": "비용 추이",
+    "dailyAverage": "일 평균",
+    "granularity": "세분성",
+    "selectPeriod": "기간 선택",
+    "serviceBreakdown": "서비스별 분석",
+    "servicesUsed": "사용된 서비스",
+    "sidebar": {
+      "loggedInAs": "로그인 계정",
+      "permissions": "권한",
+      "role": "역할"
+    },
+    "timeRanges": {
+      "currentMonth": "이번 달",
+      "daily": "일별",
+      "last30Days": "최근 30일",
+      "last7Days": "최근 7일",
+      "last90Days": "최근 90일",
+      "monthly": "월별"
+    },
+    "title": "비용 대시보드",
+    "topService": "상위 서비스",
+    "totalCost": "총 비용",
+    "welcome": "다시 오신 것을 환영합니다"
+  },
+  "dateTime": {
+    "date": "날짜",
+    "dateFormat": "YYYY/MM/DD",
+    "dateTimeFormat": "YYYY/MM/DD HH:mm",
+    "lastMonth": "지난 달",
+    "lastWeek": "지난 주",
+    "thisMonth": "이번 달",
+    "thisWeek": "이번 주",
+    "timeFormat": "HH:mm",
+    "today": "오늘",
+    "weekdays": {
+      "fri": "금",
+      "mon": "월",
+      "sat": "토",
+      "sun": "일",
+      "thu": "목",
+      "tue": "화",
+      "wed": "수"
+    },
+    "yesterday": "어제"
+  },
+  "emailConfig": {
+    "active": "활성",
+    "addEmailConfiguration": "이메일 구성 추가",
+    "configDeleteError": "이메일 설정 삭제 실패",
+    "configDeletedSuccess": "이메일 설정이 성공적으로 삭제되었습니다",
+    "configSaveError": "이메일 설정 저장 실패",
+    "configSavedSuccess": "이메일 설정이 성공적으로 저장되었습니다",
+    "deleteConfiguration": "구성 삭제",
+    "deleteConfirmation": "이메일 구성을 삭제하시겠습니까? 이 작업은 취소할 수 없으며 이 테넌트의 모든 이메일 알림이 비활성화됩니다.",
+    "deleteEmailConfiguration": "이메일 구성 삭제",
+    "deleting": "삭제 중...",
+    "description": "테넌트의 예약된 보고서 이메일 전송을 위한 SMTP 설정 구성",
+    "editConfiguration": "구성 편집",
+    "enableEmailNotifications": "이메일 알림 활성화",
+    "enterEmailPlaceholder": "테스트할 이메일 주소 입력",
+    "enterPassword": "비밀번호 입력",
+    "enterTestEmailError": "테스트 이메일 주소를 입력하세요",
+    "fromEmail": "보내는 이메일",
+    "fromName": "보내는 이름",
+    "hasPassword": "••••••••",
+    "inactive": "비활성",
+    "lastTested": "마지막 테스트",
+    "leaveBlankToKeepExisting": "기존 값을 유지하려면 비워두세요",
+    "loading": "이메일 설정 로드 중...",
+    "neverTested": "테스트한 적 없음",
+    "noConfigDescription": "예약된 보고서의 이메일 알림을 활성화하려면 SMTP 서버를 설정하세요.",
+    "noConfigurationFound": "이메일 구성을 찾을 수 없음",
+    "notConfigured": "구성되지 않음",
+    "portOptions": {
+      "25": "25 (표준)",
+      "2525": "2525 (대체)",
+      "465": "465 (SSL/TLS)",
+      "587": "587 (STARTTLS)"
+    },
+    "saveConfiguration": "구성 저장",
+    "saving": "저장 중...",
+    "security": "보안",
+    "sendTestEmail": "테스트 이메일 전송",
+    "smtpConfigDescription": "이메일 알림 전송을 위한 SMTP 서버 설정 구성",
+    "smtpConfiguration": "SMTP 구성",
+    "smtpHost": "SMTP 호스트",
+    "smtpPassword": "SMTP 비밀번호",
+    "smtpPort": "SMTP 포트",
+    "smtpUser": "SMTP 사용자명",
+    "testEmail": "테스트 이메일",
+    "testEmailAddress": "테스트 이메일 주소",
+    "testEmailConfiguration": "이메일 구성 테스트",
+    "testEmailDescription": "SMTP 구성이 올바르게 작동하는지 확인하기 위해 테스트 이메일을 전송합니다.",
+    "testEmailSentSuccess": "테스트 이메일이 성공적으로 전송되었습니다!",
+    "testing": "전송 중...",
+    "title": "이메일 구성",
+    "useSslTls": "SSL/TLS 사용 (포트 465에 필요)"
+  },
+  "errors": {
+    "createFailed": "리소스 생성에 실패했습니다",
+    "deleteFailed": "리소스 삭제에 실패했습니다",
+    "duplicateEntry": "이 항목은 이미 존재합니다",
+    "forbidden": "액세스 금지",
+    "generic": "오류가 발생했습니다. 다시 시도해주세요.",
+    "genericError": "오류가 발생했습니다",
+    "invalidInput": "잘못된 입력이 제공되었습니다",
+    "networkError": "네트워크 오류. 연결을 확인하세요.",
+    "notFound": "리소스를 찾을 수 없습니다",
+    "serverError": "내부 서버 오류",
+    "sessionExpired": "세션이 만료되었습니다. 다시 로그인하세요.",
+    "unauthorized": "이 작업을 수행할 권한이 없습니다",
+    "updateFailed": "리소스 업데이트에 실패했습니다",
+    "validation": "유효성 검사 오류"
+  },
+  "navigation": {
+    "adminConsole": "관리자 콘솔",
+    "appName": "OpsNow Platform",
+    "costs": "비용",
+    "dashboard": "대시보드",
+    "logout": "로그아웃",
+    "myAccount": "내 계정",
+    "reports": "리포트",
+    "settings": "설정",
+    "timezoneSettings": "시간대 설정"
+  },
+  "saml": {
+    "actions": {
+      "copiedToClipboard": "클립보드에 복사됨",
+      "saveConfiguration": "구성 저장",
+      "saving": "저장 중...",
+      "testConfiguration": "SAML 구성 테스트",
+      "testInstructions": "테스트 지침",
+      "updateError": "SAML 구성 업데이트 실패",
+      "updateSuccess": "SAML 구성이 성공적으로 업데이트되었습니다"
+    },
+    "advanced": {
+      "attributeMapping": "속성 매핑",
+      "clockSkew": "클럭 스큐 (ms)",
+      "digestAlgorithm": "다이제스트 알고리즘",
+      "digestAlgorithmPlaceholder": "sha256",
+      "emailAttribute": "이메일 속성",
+      "emailAttributePlaceholder": "email",
+      "nameAttribute": "이름 속성",
+      "nameAttributePlaceholder": "name",
+      "nameIdFormat": "이름 ID 형식",
+      "nameIdFormatPlaceholder": "urn:oasis:names:tc:SAML:1.1:nameid-format:emailAddress",
+      "signatureAlgorithm": "서명 알고리즘",
+      "signatureAlgorithmPlaceholder": "sha256",
+      "title": "고급 설정"
+    },
+    "description": "이 테넌트의 SAML SSO 구성",
+    "disabled": "SAML 비활성화됨",
+    "enabled": "SAML 활성화됨",
+    "fields": {
+      "callbackUrl": "콜백 URL",
+      "certificate": "X.509 인증서",
+      "certificatePlaceholder": "-----BEGIN CERTIFICATE-----\n...\n-----END CERTIFICATE-----",
+      "entryPoint": "IdP 진입점",
+      "entryPointPlaceholder": "https://your-idp.com/saml/sso",
+      "issuer": "발급자 (엔티티 ID)",
+      "issuerDescription": "애플리케이션의 고유 식별자",
+      "issuerPlaceholder": "https://your-app.com/saml/metadata",
+      "metadataUrl": "메타데이터 URL",
+      "serviceProviderMetadata": "서비스 제공자 메타데이터"
+    },
+    "importMetadata": {
+      "enterUrl": "메타데이터 URL을 입력하세요",
+      "error": "메타데이터 가져오기 실패",
+      "import": "가져오기",
+      "importing": "메타데이터 가져오는 중...",
+      "readFileError": "파일 읽기 실패",
+      "success": "메타데이터를 성공적으로 가져왔습니다",
+      "title": "메타데이터에서 가져오기",
+      "uploadXml": "또는 XML 파일 업로드",
+      "uploadXmlFile": "XML 파일을 업로드하세요",
+      "urlPlaceholder": "https://idp.example.com/metadata"
+    },
+    "loading": "SAML 구성 로드 중...",
+    "settings": "SAML 설정",
+    "title": "SAML 구성"
+  },
+  "service": {
+    "costPerDay": "일일 비용",
+    "costTrend": "비용 추이",
+    "dailyAverage": "일 평균",
+    "differentUsageTypes": "다양한 사용 유형",
+    "totalCost": "총 비용",
+    "totalUsage": "총 사용량",
+    "usageTypeBreakdown": "사용 유형별 분석",
+    "usageTypes": "사용 유형",
+    "usageUnits": "사용 단위"
+  },
+  "sessions": {
+    "allRevoked": "세션 종료됨",
+    "allRevokedDescription": "다른 모든 세션이 성공적으로 종료되었습니다.",
+    "currentSession": "현재 세션",
+    "description": "활성 로그인 세션을 관리합니다",
+    "expires": "만료",
+    "ip": "IP:",
+    "lastActive": "마지막 활동",
+    "loadError": "세션을 로드하지 못했습니다. 나중에 다시 시도하세요.",
+    "noSessions": "활성 세션이 없습니다",
+    "revoke": "종료",
+    "revokeAllConfirmation": "다른 모든 세션을 종료하시겠습니까? 이 장치에서는 로그인 상태가 유지되지만 다른 모든 장치에서 다시 로그인해야 합니다.",
+    "revokeAllOtherSessions": "다른 모든 세션 종료",
+    "revokeAllOthers": "다른 모든 세션 종료",
+    "revokeAllSessions": "모든 세션 종료",
+    "revokeConfirmation": "정말로 이 세션을 종료하시겠습니까? 사용자가 다시 로그인해야 합니다.",
+    "revokeSession": "세션 종료",
+    "revoked": "세션 종료됨",
+    "revokedDescription": "세션이 성공적으로 종료되었습니다.",
+    "revoking": "종료 중...",
+    "title": "활성 세션",
+    "unknownDevice": "알 수 없는 장치"
+  },
+  "settings": {
+    "authSecurity": {
+      "mfa": {
+        "description": "모든 사용자에게 2단계 인증을 요구합니다",
+        "title": "다중 인증"
+      },
+      "passwordPolicy": {
+        "description": "사용자 비밀번호에 대한 최소 요구 사항을 설정합니다",
+        "title": "비밀번호 정책"
+      },
+      "sessionTimeout": {
+        "description": "지정된 시간 후 비활성 사용자를 자동으로 로그아웃합니다",
+        "title": "세션 타임아웃"
+      },
+      "sso": {
+        "description": "조직을 위한 SAML 기반 SSO를 구성합니다",
+        "title": "싱글 사인온 (SSO)"
+      }
+    },
+    "categories": {
+      "authSecurity": "인증 및 보안",
+      "integrations": "통합",
+      "organization": "조직"
+    },
+    "title": "설정"
+  },
+  "timezone": {
+    "description": "모든 날짜와 시간을 로컬 시간으로 표시하려면 시간대를 선택하세요",
+    "label": "시간대",
+    "noTimezoneFound": "시간대를 찾을 수 없습니다.",
+    "regions": {
+      "asia": "아시아",
+      "australiaPacific": "호주 및 태평양",
+      "europe": "유럽",
+      "northAmerica": "북미"
+    },
+    "saved": "시간대가 성공적으로 저장되었습니다",
+    "saving": "저장 중...",
+    "searchPlaceholder": "시간대 검색...",
+    "title": "시간대 설정"
+  },
+  "users": {
+    "accessDenied": "액세스 거부",
+    "accessDeniedMessage": "관리자만 사용자를 관리할 수 있습니다.",
+    "addUser": "사용자 추가",
+    "addUserDescription": "시스템에 새 사용자를 추가합니다.",
+    "allUsersAcrossTenants": "모든 테넌트의 등록된 사용자",
+    "createNewUser": "새 사용자 만들기",
+    "createUser": "사용자 생성",
+    "deleteConfirmation": "정말로 이 사용자를 삭제하시겠습니까?",
+    "deleteConfirmationMessage": "정말로 이 사용자를 삭제하시겠습니까? 이 작업은 취소할 수 없습니다.",
+    "deleteUser": "사용자 삭제",
+    "editUser": "사용자 수정",
+    "fields": {
+      "email": "이메일",
+      "emailPlaceholder": "user@example.com",
+      "firstName": "이름",
+      "firstNamePlaceholder": "길동",
+      "lastName": "성",
+      "lastNamePlaceholder": "홍",
+      "name": "이름",
+      "namePlaceholder": "홍길동",
+      "password": "비밀번호",
+      "passwordPlaceholder": "비밀번호 입력",
+      "phoneNumber": "전화번호",
+      "phoneNumberPlaceholder": "+821012345678",
+      "role": "역할",
+      "tenant": "테넌트"
+    },
+    "leaveBlankForExistingPassword": "기존 비밀번호를 유지하려면 비워두세요",
+    "loadingTenants": "테넌트 로딩 중...",
+    "loadingUsers": "사용자 로딩 중...",
+    "manageAcrossAllTenants": "모든 테넌트의 사용자 관리",
+    "manageWithinOrganization": "조직 내 사용자 관리",
+    "noTenant": "해당 없음",
+    "noTenantsAvailable": "사용 가능한 테넌트가 없습니다",
+    "phoneNumberAutoVerified": "관리자가 설정한 전화번호는 자동으로 인증됩니다",
+    "roles": {
+      "admin": "관리자",
+      "systemAdmin": "시스템 관리자",
+      "user": "사용자"
+    },
+    "saving": "저장 중...",
+    "selectRole": "역할 선택",
+    "selectTenant": "테넌트 선택",
+    "status": {
+      "active": "활성",
+      "inactive": "비활성",
+      "locked": "잠김"
+    },
+    "table": {
+      "actions": "작업",
+      "created": "생성일",
+      "role": "역할",
+      "status": "상태",
+      "tenant": "테넌트",
+      "user": "사용자"
+    },
+    "title": "사용자 관리",
+    "toast": {
+      "deleteUserError": "사용자 삭제 실패",
+      "error": "오류가 발생했습니다",
+      "userCreatedSuccess": "사용자가 성공적으로 생성되었습니다",
+      "userDeletedSuccess": "사용자가 성공적으로 삭제되었습니다",
+      "userUpdatedSuccess": "사용자가 성공적으로 업데이트되었습니다"
+    },
+    "updateUser": "사용자 업데이트",
+    "updateUserDescription": "사용자 정보 및 권한을 업데이트합니다.",
+    "usersWithinOrganization": "조직 내 사용자"
+  }
+}

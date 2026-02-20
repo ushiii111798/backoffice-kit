@@ -1,0 +1,516 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+// Enums
+enum UserRole {
+  SYSTEM_ADMIN @map("system_admin")
+  ADMIN        @map("admin")
+  USER         @map("user")
+
+  @@map("user_role")
+}
+
+enum ReportFrequency {
+  DAILY   @map("daily")
+  WEEKLY  @map("weekly")
+  MONTHLY @map("monthly")
+  CUSTOM  @map("custom")
+
+  @@map("report_frequency")
+}
+
+enum ReportType {
+  COST_SUMMARY      @map("cost_summary")
+  SERVICE_BREAKDOWN @map("service_breakdown")
+  FORECAST          @map("forecast")
+
+  @@map("report_type")
+}
+
+enum TimeRange {
+  TODAY         @map("today")
+  YESTERDAY     @map("yesterday")
+  LAST_7_DAYS   @map("last_7_days")
+  LAST_14_DAYS  @map("last_14_days")
+  LAST_30_DAYS  @map("last_30_days")
+  LAST_60_DAYS  @map("last_60_days")
+  LAST_90_DAYS  @map("last_90_days")
+  LAST_6_MONTHS @map("last_6_months")
+  LAST_12_MONTHS @map("last_12_months")
+  THIS_WEEK     @map("this_week")
+  LAST_WEEK     @map("last_week")
+  THIS_MONTH    @map("this_month")
+  LAST_MONTH    @map("last_month")
+  THIS_QUARTER  @map("this_quarter")
+  LAST_QUARTER  @map("last_quarter")
+  THIS_YEAR     @map("this_year")
+  LAST_YEAR     @map("last_year")
+  CUSTOM        @map("custom")
+
+  @@map("time_range")
+}
+
+enum NotificationType {
+  EMAIL    @map("email")
+  SLACK    @map("slack")
+  TELEGRAM @map("telegram")
+
+  @@map("notification_type")
+}
+
+enum ExecutionStatus {
+  RUNNING   @map("running")
+  COMPLETED @map("completed")
+  FAILED    @map("failed")
+
+  @@map("execution_status")
+}
+
+enum JobStatus {
+  PENDING    @map("pending")
+  RUNNING    @map("running")
+  COMPLETED  @map("completed")
+  FAILED     @map("failed")
+  CANCELLED  @map("cancelled")
+  RETRYING   @map("retrying")
+
+  @@map("job_status")
+}
+
+enum JobType {
+  SCHEDULED_REPORT @map("scheduled_report")
+  SESSION_CLEANUP  @map("session_cleanup")
+  DATA_CLEANUP     @map("data_cleanup")
+  CUSTOM           @map("custom")
+
+  @@map("job_type")
+}
+
+enum ActivityAction {
+  CREATE  @map("create")
+  UPDATE  @map("update")
+  DELETE  @map("delete")
+  LOGIN   @map("login")
+  LOGOUT  @map("logout")
+  VIEW    @map("view")
+  EXECUTE @map("execute")
+  EXPORT  @map("export")
+
+  @@map("activity_action")
+}
+
+enum ActivityResource {
+  USER            @map("user")
+  TENANT          @map("tenant")
+  REPORT          @map("report")
+  EMAIL_SETTINGS  @map("email_settings")
+  AUTH            @map("auth")
+  SYSTEM          @map("system")
+  SAML_CONFIG     @map("saml_config")
+  PERMISSION      @map("permission")
+  USER_SESSION    @map("user_session")
+
+  @@map("activity_resource")
+}
+
+enum UserPermission {
+  ACCESS_DASHBOARD @map("access_dashboard")
+
+  @@map("user_permission")
+}
+
+enum OTPPurpose {
+  EMAIL_VERIFICATION     @map("email_verification")
+  PASSWORD_RESET         @map("password_reset")
+  ACCOUNT_RECOVERY       @map("account_recovery")
+  TWO_FACTOR_AUTH        @map("two_factor_auth")
+  LOGIN_VERIFICATION     @map("login_verification")
+  PROFILE_UPDATE         @map("profile_update")
+  SENSITIVE_ACTION       @map("sensitive_action")
+  TENANT_INVITE          @map("tenant_invite")
+
+  @@map("otp_purpose")
+}
+
+enum OTPDeliveryMethod {
+  EMAIL @map("email")
+
+  @@map("otp_delivery_method")
+}
+
+// Models
+model Tenant {
+  id                String   @id @default(cuid())
+  name              String   @db.VarChar(255)
+  domain            String?  @unique @db.VarChar(255)
+  
+  // SAML Configuration
+  samlEnabled                   Boolean @default(false) @map("saml_enabled")
+  samlEntryPoint               String? @map("saml_entry_point") @db.VarChar(500)
+  samlIssuer                   String? @map("saml_issuer") @db.VarChar(255)
+  samlCert                     String? @map("saml_cert") @db.Text
+  samlCallbackUrl              String? @map("saml_callback_url") @db.VarChar(500)
+  samlAcceptedClockSkewMs      Int?    @default(-1) @map("saml_accepted_clock_skew_ms")
+  samlIdentifierFormat         String? @default("urn:oasis:names:tc:SAML:1.1:nameid-format:emailAddress") @map("saml_identifier_format") @db.VarChar(255)
+  samlSignatureAlgorithm       String? @default("sha256") @map("saml_signature_algorithm") @db.VarChar(50)
+  samlDigestAlgorithm          String? @default("sha256") @map("saml_digest_algorithm") @db.VarChar(50)
+  samlValidateInResponseTo     Boolean @default(false) @map("saml_validate_in_response_to")
+  samlDisableRequestedAuthnContext Boolean @default(false) @map("saml_disable_requested_authn_context")
+  samlAuthnContext             String? @default("urn:oasis:names:tc:SAML:2.0:ac:classes:PasswordProtectedTransport") @map("saml_authn_context") @db.VarChar(255)
+  samlForceAuthn               Boolean @default(false) @map("saml_force_authn")
+  samlSkipRequestCompression   Boolean @default(false) @map("saml_skip_request_compression")
+  samlPrivateCert              String? @map("saml_private_cert") @db.Text
+  samlDecryptionPvk            String? @map("saml_decryption_pvk") @db.Text
+  samlAdditionalParams         Json?   @map("saml_additional_params") @db.JsonB
+  
+  isActive   Boolean   @default(true) @map("is_active")
+  createdAt  DateTime  @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt  DateTime  @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  // Relations
+  users              User[]
+  scheduledReports   ScheduledReport[]
+  emailSettings      TenantEmailSettings?
+  activityLogs       ActivityLog[]
+  otpVerifications   OTPVerification[]
+  jobs               JobQueue[]
+
+  @@index([domain])
+  @@index([isActive])
+  @@map("tenants")
+}
+
+model User {
+  id                     String   @id @default(cuid())
+  email                  String   @unique @db.VarChar(255)
+  passwordHash           String   @map("password_hash") @db.Text
+  firstName              String?  @map("first_name") @db.VarChar(100)
+  lastName               String?  @map("last_name") @db.VarChar(100)
+  role                   UserRole @default(USER)
+  timezone               String?  @default("Asia/Seoul") @db.VarChar(50)
+  phoneNumber            String?  @map("phone_number") @db.VarChar(20)
+  phoneVerified          Boolean  @default(false) @map("phone_verified")
+  phoneVerifiedAt        DateTime? @map("phone_verified_at") @db.Timestamptz(6)
+  totpEnabled            Boolean  @default(false) @map("totp_enabled")
+  totpSecretEncrypted    String?  @map("totp_secret_encrypted") @db.Text
+  totpLastUsedTimeStep   Int?     @map("totp_last_used_time_step")
+  totpRecoveryCodeHashes String[] @default([]) @map("totp_recovery_code_hashes")
+  tenantId               String   @map("tenant_id")
+  isActive               Boolean  @default(true) @map("is_active")
+  createdAt              DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt              DateTime @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  // Relations
+  tenant           Tenant                  @relation(fields: [tenantId], references: [id], onDelete: Cascade)
+  sessions         UserSession[]
+  createdReports   ScheduledReport[]
+  activityLogs     ActivityLog[]
+  permissions      UserPermissions[]
+  otpVerifications OTPVerification[]
+
+  @@index([email])
+  @@index([phoneNumber])
+  @@index([tenantId])
+  @@index([role])
+  @@index([isActive])
+  @@index([phoneVerified])
+  @@index([totpEnabled])
+  @@map("users")
+}
+
+model UserSession {
+  id         String    @id @default(cuid())
+  userId     String    @map("user_id")
+  token      String    @unique @db.VarChar(500)
+  expiresAt  DateTime  @map("expires_at") @db.Timestamptz(6)
+  createdAt  DateTime  @default(now()) @map("created_at") @db.Timestamptz(6)
+  lastUsedAt DateTime  @default(now()) @map("last_used_at") @db.Timestamptz(6)
+  ipAddress  String?   @map("ip_address") @db.Inet
+  userAgent  String?   @map("user_agent") @db.Text
+  deviceName String?   @map("device_name") @db.VarChar(255)
+  isActive   Boolean   @default(true) @map("is_active")
+
+  // Relations
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([token])
+  @@index([userId])
+  @@index([expiresAt])
+  @@index([isActive])
+  @@map("user_sessions")
+}
+
+model ScheduledReport {
+  id              String          @id @default(cuid())
+  tenantId        String          @map("tenant_id")
+  name            String          @db.VarChar(255)
+  description     String?         @db.Text
+  frequency       ReportFrequency
+  schedule        String          @db.VarChar(100) // cron expression
+  reportType      ReportType      @map("report_type")
+  filters         Json?           @db.JsonB // JSON with report filters
+  timeRange       TimeRange       @map("time_range")
+  customStartDate DateTime?       @map("custom_start_date") @db.Date
+  customEndDate   DateTime?       @map("custom_end_date") @db.Date
+  isActive        Boolean         @default(true) @map("is_active")
+  createdBy       String          @map("created_by")
+  createdAt       DateTime        @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt       DateTime        @updatedAt @map("updated_at") @db.Timestamptz(6)
+  lastRunAt       DateTime?       @map("last_run_at") @db.Timestamptz(6)
+  nextRunAt       DateTime?       @map("next_run_at") @db.Timestamptz(6)
+
+  // Relations
+  tenant        Tenant             @relation(fields: [tenantId], references: [id], onDelete: Cascade)
+  creator       User               @relation(fields: [createdBy], references: [id])
+  notifications ReportNotification[]
+  executions    ReportExecution[]
+
+  @@index([tenantId])
+  @@index([isActive])
+  @@index([nextRunAt])
+  @@index([reportType])
+  @@map("scheduled_reports")
+}
+
+model ReportNotification {
+  id        String           @id @default(cuid())
+  reportId  String           @map("report_id")
+  type      NotificationType
+  config    Json             @db.JsonB // JSON with notification config
+  isActive  Boolean          @default(true) @map("is_active")
+  createdAt DateTime         @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt DateTime         @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  // Relations
+  report ScheduledReport @relation(fields: [reportId], references: [id], onDelete: Cascade)
+
+  @@index([reportId])
+  @@index([type])
+  @@map("report_notifications")
+}
+
+model ReportExecution {
+  id                 String          @id @default(cuid())
+  reportId           String          @map("report_id")
+  status             ExecutionStatus
+  startedAt          DateTime        @default(now()) @map("started_at") @db.Timestamptz(6)
+  completedAt        DateTime?       @map("completed_at") @db.Timestamptz(6)
+  errorMessage       String?         @map("error_message") @db.Text
+  reportData         Json?           @map("report_data") @db.JsonB // JSON with generated report data
+  notificationsSent  Int             @default(0) @map("notifications_sent")
+  createdAt          DateTime        @default(now()) @map("created_at") @db.Timestamptz(6)
+
+  // Relations
+  report ScheduledReport @relation(fields: [reportId], references: [id], onDelete: Cascade)
+
+  @@index([reportId])
+  @@index([status])
+  @@index([startedAt])
+  @@map("report_executions")
+}
+
+model TenantEmailSettings {
+  id          String  @id @default(cuid())
+  tenantId    String  @unique @map("tenant_id")
+  smtpHost    String  @map("smtp_host") @db.VarChar(255)
+  smtpPort    Int     @default(587) @map("smtp_port")
+  smtpSecure  Boolean @default(false) @map("smtp_secure") // true for 465, false for other ports
+  smtpUsername String? @map("smtp_username") @db.VarChar(255)
+  smtpPassword String? @map("smtp_password") @db.Text
+  fromEmail   String  @map("from_email") @db.VarChar(255)
+  fromName    String  @map("from_name") @db.VarChar(255)
+  replyToEmail String? @map("reply_to_email") @db.VarChar(255)
+  isActive    Boolean @default(true) @map("is_active")
+  createdAt   DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt   DateTime @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  // Relations
+  tenant Tenant @relation(fields: [tenantId], references: [id], onDelete: Cascade)
+
+  @@index([tenantId])
+  @@map("tenant_email_settings")
+}
+
+model ActivityLog {
+  id           String           @id @default(cuid())
+  tenantId     String           @map("tenant_id")
+  userId       String?          @map("user_id") // Allow null for system actions
+  action       ActivityAction
+  resource     ActivityResource
+  resourceId   String?          @map("resource_id") @db.VarChar(255) // ID of the affected resource
+  description  String           @db.Text // Human-readable description
+  metadata     Json?            @db.JsonB // JSON with additional context
+  ipAddress    String?          @map("ip_address") @db.Inet
+  userAgent    String?          @map("user_agent") @db.Text
+  success      Boolean          @default(true)
+  errorMessage String?          @map("error_message") @db.Text
+  createdAt    DateTime         @default(now()) @map("created_at") @db.Timestamptz(6)
+
+  // Relations
+  tenant Tenant @relation(fields: [tenantId], references: [id], onDelete: Cascade)
+  user   User?  @relation(fields: [userId], references: [id], onDelete: SetNull)
+
+  @@index([tenantId])
+  @@index([userId])
+  @@index([action])
+  @@index([resource])
+  @@index([createdAt])
+  @@index([tenantId, createdAt]) // Composite index for tenant-specific time queries
+  @@map("activity_logs")
+}
+
+model SystemSettings {
+  id          String   @id @default("system") // Single row with fixed ID
+  
+  // Email Configuration
+  emailEnabled Boolean @default(false) @map("email_enabled")
+  smtpHost     String? @map("smtp_host") @db.VarChar(255)
+  smtpPort     Int     @default(587) @map("smtp_port")
+  smtpSecure   Boolean @default(false) @map("smtp_secure")
+  smtpUsername String? @map("smtp_username") @db.VarChar(255)
+  smtpPassword String? @map("smtp_password") @db.Text
+  fromEmail    String? @map("from_email") @db.VarChar(255)
+  fromName     String? @map("from_name") @db.VarChar(255)
+  
+  // Notification Settings
+  notificationsEnabled      Boolean @default(true) @map("notifications_enabled")
+  emailNotificationsEnabled Boolean @default(true) @map("email_notifications_enabled")
+  slackEnabled             Boolean @default(false) @map("slack_enabled")
+  slackWebhookUrl          String? @map("slack_webhook_url") @db.Text
+  telegramEnabled          Boolean @default(false) @map("telegram_enabled")
+  telegramBotToken         String? @map("telegram_bot_token") @db.Text
+  
+  // System-wide defaults
+  defaultTimezone          String  @default("Asia/Seoul") @map("default_timezone") @db.VarChar(50)
+  sessionTimeout           Int     @default(86400) @map("session_timeout") // seconds (24 hours)
+  maxLoginAttempts         Int     @default(5) @map("max_login_attempts")
+  passwordMinLength        Int     @default(8) @map("password_min_length")
+  passwordRequireUppercase Boolean @default(true) @map("password_require_uppercase")
+  passwordRequireLowercase Boolean @default(true) @map("password_require_lowercase") 
+  passwordRequireNumbers   Boolean @default(true) @map("password_require_numbers")
+  passwordRequireSymbols   Boolean @default(false) @map("password_require_symbols")
+  
+  createdAt DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt DateTime @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  @@map("system_settings")
+}
+
+model UserPermissions {
+  id         String         @id @default(cuid())
+  userId     String         @map("user_id")
+  permission UserPermission
+  createdAt  DateTime       @default(now()) @map("created_at") @db.Timestamptz(6)
+  
+  // Relations
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+  
+  @@unique([userId, permission])
+  @@index([userId])
+  @@map("user_permissions")
+}
+
+model OTPVerification {
+  id              String     @id @default(cuid())
+  email           String?    @db.VarChar(255)
+  code            String     @db.VarChar(10)
+  purpose         OTPPurpose
+  deliveryMethod  OTPDeliveryMethod @default(EMAIL) @map("delivery_method")
+  tenantId        String?    @map("tenant_id") // Optional, for tenant-specific OTPs
+  userId          String?    @map("user_id")   // Optional, for user-specific OTPs
+  attempts        Int        @default(0)
+  maxAttempts     Int        @default(3) @map("max_attempts")
+  verified        Boolean    @default(false)
+  verifiedAt      DateTime?  @map("verified_at") @db.Timestamptz(6)
+  expiresAt       DateTime   @map("expires_at") @db.Timestamptz(6)
+  ipAddress       String?    @map("ip_address") @db.Inet
+  userAgent       String?    @map("user_agent") @db.Text
+  metadata        Json?      @db.JsonB // Additional context data
+  invalidatedAt   DateTime?  @map("invalidated_at") @db.Timestamptz(6)
+  invalidatedBy   String?    @map("invalidated_by") // Who invalidated (user, system, admin)
+  createdAt       DateTime   @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt       DateTime   @updatedAt @map("updated_at") @db.Timestamptz(6)
+  
+  // Relations
+  tenant Tenant? @relation(fields: [tenantId], references: [id], onDelete: Cascade)
+  user   User?   @relation(fields: [userId], references: [id], onDelete: Cascade)
+  
+  @@index([email])
+  @@index([purpose])
+  @@index([tenantId])
+  @@index([userId])
+  @@index([expiresAt])
+  @@index([verified])
+  @@index([email, purpose]) // Composite index for common queries
+  @@index([createdAt])
+  @@map("otp_verifications")
+}
+
+model JobQueue {
+  id              String    @id @default(cuid())
+  type            JobType
+  status          JobStatus @default(PENDING)
+  priority        Int       @default(0) // Higher number = higher priority
+  payload         Json      @db.JsonB // Job-specific data
+  maxRetries      Int       @default(3) @map("max_retries")
+  retryCount      Int       @default(0) @map("retry_count")
+  retryDelay      Int       @default(60000) @map("retry_delay") // Milliseconds
+  scheduledFor    DateTime  @map("scheduled_for") @db.Timestamptz(6)
+  lockedAt        DateTime? @map("locked_at") @db.Timestamptz(6)
+  lockedBy        String?   @map("locked_by") @db.VarChar(255) // Instance ID
+  startedAt       DateTime? @map("started_at") @db.Timestamptz(6)
+  completedAt     DateTime? @map("completed_at") @db.Timestamptz(6)
+  failedAt        DateTime? @map("failed_at") @db.Timestamptz(6)
+  cancelledAt     DateTime? @map("cancelled_at") @db.Timestamptz(6)
+  error           String?   @db.Text
+  result          Json?     @db.JsonB // Job execution result
+  tenantId        String?   @map("tenant_id") // Optional, for tenant-specific jobs
+  createdBy       String?   @map("created_by") // User ID who created the job
+  metadata        Json?     @db.JsonB // Additional metadata
+  createdAt       DateTime  @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt       DateTime  @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  // Relations
+  tenant          Tenant?   @relation(fields: [tenantId], references: [id], onDelete: Cascade)
+  executions      JobExecution[]
+
+  @@index([status, scheduledFor])
+  @@index([type])
+  @@index([tenantId])
+  @@index([lockedAt])
+  @@index([priority])
+  @@index([createdAt])
+  @@map("job_queue")
+}
+
+model JobExecution {
+  id              String    @id @default(cuid())
+  jobId           String    @map("job_id")
+  instanceId      String    @map("instance_id") @db.VarChar(255) // Worker instance ID
+  status          JobStatus
+  startedAt       DateTime  @map("started_at") @db.Timestamptz(6)
+  completedAt     DateTime? @map("completed_at") @db.Timestamptz(6)
+  duration        Int?      // Milliseconds
+  error           String?   @db.Text
+  logs            Json?     @db.JsonB // Execution logs
+  metrics         Json?     @db.JsonB // Performance metrics
+  createdAt       DateTime  @default(now()) @map("created_at") @db.Timestamptz(6)
+
+  // Relations
+  job             JobQueue  @relation(fields: [jobId], references: [id], onDelete: Cascade)
+
+  @@index([jobId])
+  @@index([instanceId])
+  @@index([status])
+  @@index([startedAt])
+  @@map("job_executions")
+}
